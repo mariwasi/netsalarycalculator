@@ -76,6 +76,10 @@ Come leggere la tabella: l'addizionale regionale è calcolata con l'**aliquota b
 
 Il numero di mensilità dipende dal contratto, e con una RAL di 28.000 € la differenza si sente: a 12 mensilità prendi **1.962,44 €** al mese, a 13 mensilità **1.811,49 €**, a 14 mensilità **1.682,09 €** — ma il netto annuo resta sempre **23.549,31 €**. RAL 28000 quanto netto con 14 mensilità? 1.682,09 € al mese; con 13 mensilità, 1.811,49 € al mese. In breve, 28000 RAL netto è 1.811,49 € al mese con 13 mensilità. Le due domande che contano di più sono quelle sui contratti più diffusi: **ral 28000 ccnl commercio netto** — il [CCNL Commercio](/ccnl-commercio/) prevede 14 mensilità, quindi 1.682,09 € al mese; il [CCNL Metalmeccanico](/ccnl-metalmeccanico/) prevede 13 mensilità, quindi 1.811,49 € al mese. Stessa RAL, stesso netto annuo, rate diverse. Per chi cerca il valore per una mensilità precisa: **ral 28000 stipendio netto 13 mensilità** è 1.811,49 € al mese, **ral 28000 stipendio netto 14 mensilità** è 1.682,09 € al mese. La tredicesima (e la quattordicesima) non sono un extra: sono dentro la RAL, come spiega la pagina sul [calcolo della RAL](/calcolo-ral/).
 
+## In sintesi
+
+RAL 28.000 € = 23.549,31 € netti l'anno; 1.962,44 € con 12, 1.811,49 € con 13, 1.682,09 € con 14 mensilità; per regione da 1.795,84 € (Molise) a 1.835,54 € (Bolzano/Trento). Usa il calcolatore per la tua regione e le tue mensilità, e confronta il dettaglio voce per voce con l'esempio di questa pagina.
+
 ## Importi vicini e guida alla RAL
 
 Se la tua RAL non è 28.000 €, i valori vicini sono: RAL 25.000 € → 1.667,93 € al mese (pagina in preparazione); [RAL 30.000 € → 1.903,85 € al mese](/stipendio-netto-ral-30000/) (Lombardia, 13 mensilità, nessun familiare a carico). Per capire cos'è la RAL, cosa include e come si converte in netto in cinque passaggi, leggi la guida [calcolo RAL](/calcolo-ral/); per applicare il calcolo alla tua RAL, alla tua regione e alle tue mensilità, usa il [calcolatore dello stipendio netto](/) e confronta il dettaglio voce per voce con l'esempio di questa pagina.

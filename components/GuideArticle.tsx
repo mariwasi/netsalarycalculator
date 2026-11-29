@@ -41,6 +41,7 @@ const toc = [
   ["passaggio-7-le-addizionali-regionali-e-comunali", "Passaggio 7: le addizionali regionali e comunali"],
   ["esempio-1-ral-30-000-euro-lombardia-13-mensilita", "Esempio 1: RAL 30.000 euro, Lombardia, 13 mensilità"],
   ["esempio-2-ral-45-000-euro-piemonte-un-figlio-di-25-anni-a-carico", "Esempio 2: RAL 45.000 euro, Piemonte, un figlio di 25 anni a carico"],
+  ["in-sintesi", "In sintesi"],
   ["come-verificare-la-tua-busta-paga-voce-per-voce", "Come verificare la tua busta paga voce per voce"],
   ["il-conguaglio-di-fine-anno-perche-a-dicembre-il-netto-cambia", "Il conguaglio di fine anno: perché a dicembre il netto cambia"],
   ["detrazioni-e-deduzioni-non-sono-la-stessa-cosa", "Detrazioni e deduzioni: non sono la stessa cosa"],
@@ -172,7 +173,7 @@ export function GuideArticle() {
             Come si calcola lo stipendio netto: la guida completa 2026
           </H2>
           <P>
-            Sapere come si arriva dal lordo al netto non serve solo a controllare la busta paga: serve a valutare un&apos;offerta di lavoro, a capire quanto vale davvero un aumento e a non farsi sorprendere dal conguaglio di fine anno. In questa guida percorriamo il calcolo stipendio netto completo, passaggio per passaggio, con le regole in vigore nel 2026 e due esempi numerici svolti fino all&apos;ultimo centesimo. La formula, in sintesi, è questa:
+            Sapere come si arriva dal lordo al netto non serve solo a controllare la busta paga: serve a valutare un&apos;offerta di lavoro, a capire quanto vale davvero un aumento e a non farsi sorprendere dal conguaglio di fine anno. In questa guida percorriamo il calcolo stipendio netto completo, passaggio per passaggio, con le regole in vigore nel 2026 e due esempi numerici svolti fino all&apos;ultimo centesimo. Per esempio, con RAL 30.000 € in Lombardia e 13 mensilità il netto è 1.903,85 € al mese. La formula, in sintesi, è questa:
           </P>
           <P>
             <strong className="text-[#16302A]">{formula}</strong>
@@ -486,6 +487,11 @@ export function GuideArticle() {
               Nota la detrazione per il figlio: non sono i 950 euro &quot;teorici&quot;, ma 541,35 euro, perché a un reddito di 40.864 euro la formula proporzionale ha già ridotto l&apos;importo del 43%. La detrazione è calcolata al 100% (unico genitore oppure accordo tra i genitori); con la ripartizione ordinaria al 50% sarebbe 270,68 euro. Chi stima il netto applicando i 950 euro pieni sovrastima il risultato di oltre 400 euro l&apos;anno.
             </P>
           </div>
+
+          <H2 id="in-sintesi">In sintesi</H2>
+          <P>
+            Parti dalla RAL, togli i contributi INPS (9,19%), calcola l&apos;IRPEF a scaglioni, applica detrazioni e bonus, poi togli le addizionali. Con RAL 30.000 € in Lombardia e 13 mensilità il netto è 1.903,85 € al mese.
+          </P>
 
           <H2 id="come-verificare-la-tua-busta-paga-voce-per-voce">Come verificare la tua busta paga voce per voce</H2>
           <P>Con le regole appena viste puoi controllare qualsiasi cedolino. Le voci da confrontare, dall&apos;alto in basso:</P>

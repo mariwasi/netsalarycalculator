@@ -7,7 +7,9 @@
 
 Se ti affidi a un calcolatore per una decisione — accettare un'offerta,
 chiedere un aumento, passare a part-time — hai diritto a sapere esattamente
-cosa fa quel calcolatore con i numeri che inserisci. Questa pagina lo spiega
+cosa fa quel calcolatore con i numeri che inserisci. La formula è: netto =
+RAL − INPS (9,19%) − IRPEF netta − addizionali + bonus 1.200 €; con RAL
+30.000 € in Lombardia il netto è 1.903,85 € al mese. Questa pagina lo spiega
 senza scorciatoie: chi gestisce il sito, la sequenza completa del calcolo
 con le sue formule, le fonti ufficiali da cui vengono le regole del 2026,
 che cosa il risultato non può dirti e quando aggiorniamo le pagine.
@@ -240,6 +242,10 @@ reddito di 40.864,50 euro la formula proporzionale ha già ridotto l'importo
 del 43%. Un calcolatore che applicasse i 950 euro pieni sovrastimerebbe il
 netto di oltre 400 euro l'anno. Se il tuo calcolatore non ti mostra questa
 formula, non puoi sapere se il suo risultato per le famiglie è corretto.
+
+## In sintesi
+
+Il netto è RAL meno INPS (9,19%), meno IRPEF netta, meno addizionali, più il bonus da 1.200 € quando spetta — ogni passaggio è scritto in questa pagina con la sua formula e può essere verificato riga per riga sulle fonti ufficiali. Con RAL 30.000 € in Lombardia e 13 mensilità il risultato è 1.903,85 € al mese.
 
 ## Da dove vengono le regole: le fonti ufficiali
 

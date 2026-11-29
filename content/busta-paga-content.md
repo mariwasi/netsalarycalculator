@@ -10,7 +10,7 @@
 
 # Busta paga: cos'è, come è fatta e cosa significano le sue voci
 
-Ogni mese la apri, guardi l'ultima riga — il netto — e la chiudi, come fa quasi chiunque. Ma la **busta paga** (o cedolino) è molto di più di un avviso di accredito: è il documento ufficiale che racconta il tuo rapporto di lavoro, voce per voce. Dentro ci sono il tuo livello, i tuoi scatti, le ferie che hai maturato, il TFR che stai accumulando e le tasse che stai pagando, divisi in quattro sezioni — testata, competenze, trattenute, riepiloghi. Se da qualche parte c'è un errore — e gli errori in busta paga esistono, quasi sempre in buona fede — l'unico modo per accorgersene è saperla leggere.
+Ogni mese la apri, guardi l'ultima riga — il netto — e la chiudi, come fa quasi chiunque: ma la **busta paga** (o cedolino) è molto di più di un avviso di accredito — è il documento ufficiale, obbligatorio dal 1953 (Legge n. 4/1953), che racconta il tuo rapporto di lavoro, voce per voce. Dentro ci sono il tuo livello, i tuoi scatti, le ferie che hai maturato, il TFR che stai accumulando e le tasse che stai pagando, divisi in quattro sezioni — testata, competenze, trattenute, riepiloghi. Se da qualche parte c'è un errore — e gli errori in busta paga esistono, quasi sempre in buona fede — l'unico modo per accorgersene è saperla leggere.
 
 Questa pagina ti spiega com'è fatta e cosa significa ogni voce. Se invece vuoi imparare come leggere buste paga, mese per mese, vai alla guida passo passo: [come leggere busta paga](/come-leggere-la-busta-paga/) — con un esempio di busta paga compilato, voce per voce. La guida parte dalla testata e arriva al netto, con i controlli da fare ogni mese.
 
@@ -77,6 +77,10 @@ La legge non impone un termine al lavoratore, ma il consiglio pratico è conserv
 ## Dalla busta paga allo stipendio netto (e ritorno)
 
 Ogni riga del cedolino è un passaggio del calcolo che parte dalla RAL e arriva al netto: lo trovi spiegato per intero nella [guida al calcolo dello stipendio netto](/come-si-calcola-stipendio-netto/). E se vuoi stimare in anticipo quanto netto deve risultare dalla tua RAL — per controllare la busta appena arriva, o per valutare un'offerta di lavoro — usa il [calcolatore dello stipendio netto](/) e confronta il risultato con il cedolino reale.
+
+## In sintesi
+
+La busta paga ha sempre quattro sezioni — testata, competenze, trattenute, riepiloghi — e il controllo che conta ogni mese è confrontare le trattenute con il calcolo: la trattenuta INPS è circa il 9,19% del lordo. Se una voce non torna, la segnalazione va fatta per iscritto all'ufficio del personale.
 
 ## Domande frequenti
 

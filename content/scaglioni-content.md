@@ -132,6 +132,10 @@ La direzione di cinque anni di riforme è costante: meno scaglioni e seconda ali
 - **Scaglioni applicati alla RAL**: gli scaglioni si applicano all'imponibile dopo i contributi INPS. Una RAL di 30.000 euro ha un imponibile di circa 27.243 euro.
 - **"Se supero i 28.000 pago il 33% su tutto"**: falso, è il mito più diffuso. Solo l'eccedenza cambia aliquota.
 
+## In sintesi
+
+Nel 2026 le aliquote sono 23% fino a 28.000 €, 33% fino a 50.000 € e 43% oltre — e ogni aliquota colpisce solo la fetta di reddito che cade nel suo scaglione. Il passaggio dal 35% al 33% vale fino a 440 € l'anno in più in tasca.
+
 ## Domande frequenti sugli scaglioni IRPEF
 
 ### Gli scaglioni IRPEF 2026 valgono anche per i pensionati?

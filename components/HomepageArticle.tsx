@@ -248,6 +248,13 @@ export function HomepageArticle() {
               Riferimenti usati: Agenzia delle Entrate, aliquote IRPEF aggiornate al 13 gennaio 2026; legge 30 dicembre 2025, n. 199; legge 30 dicembre 2024, n. 207; circolare INPS 30 gennaio 2026, n. 6; articoli 12 e 13 del TUIR; portale del Dipartimento delle Finanze per le addizionali regionali 2026.
             </p>
           </article>
+
+          <article>
+            <h2 id="in-sintesi" className={heading}>In sintesi</h2>
+            <p className="mt-2">
+              Inserisci la RAL, scegli regione e mensilità: il calcolatore toglie INPS 9,19%, IRPEF a scaglioni e addizionali, poi aggiunge il bonus da 1.200 € se spetta. Con RAL 30.000 € in Lombardia e 13 mensilità il risultato è 1.903,85 € al mese.
+            </p>
+          </article>
         </div>
       </div>
     </section>

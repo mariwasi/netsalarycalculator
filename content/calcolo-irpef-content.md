@@ -244,6 +244,10 @@ teorici), l'IRPEF netta scende a 9.350,81 € e il netto annuo sale a
 30.647,37 €. Se hai un figlio tra 21 e 29 anni, è quello il numero da
 confrontare con il tuo, non il teorico.
 
+## In sintesi
+
+L'IRPEF 2026 si calcola a scaglioni — 23% fino a 28.000 €, 33% fino a 50.000 €, 43% oltre — sull'imponibile dopo l'INPS; poi detrazioni da lavoro, taglio del cuneo e bonus riducono l'imposta. Con RAL 45.000 € in Lombardia il risultato è 9.892,16 € di IRPEF netta e 30.265,39 € di netto annuo.
+
 ## Perché altri siti mostrano cifre diverse (e quando preoccuparsi)
 
 Se confronti questa pagina con altri calcolatori o guide e trovi numeri

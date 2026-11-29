@@ -137,6 +137,10 @@ La RAL non è quello che costi all'azienda. Il datore di lavoro aggiunge, a suo 
 - **"Il calcolatore X dice un'altra cifra, quindi uno dei due sbaglia."** Prima verifica le tre cause classiche: il vecchio 35% invece del 33%, la base diversa (RAL invece di imponibile), il cuneo omesso dall'IRPEF netta. Sono spiegate nella pagina sul [calcolo dell'IRPEF](/calcolo-irpef/).
 - **"RAL = Reddito Annuo Lordo."** No: significa Retribuzione Annua Lorda — e la differenza non è solo di parole.
 
+## In sintesi
+
+La RAL è il lordo annuo, mensilità incluse; il netto si ottiene togliendo INPS 9,19%, IRPEF a scaglioni e addizionali, e aggiungendo il bonus da 1.200 € se spetta. Con RAL 30.000 € in Lombardia e 13 mensilità il netto è 24.750,10 € l'anno, cioè 1.903,85 € al mese.
+
 ## Domande frequenti sulla RAL
 
 ### Come si calcola la RAL?

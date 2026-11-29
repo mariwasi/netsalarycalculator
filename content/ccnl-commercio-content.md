@@ -5,7 +5,7 @@
 
 # CCNL Commercio: come funzionano i livelli e quanto cambia lo stipendio netto — hub
 
-Il CCNL Commercio — Terziario, Distribuzione e Servizi, codice CNEL H011 — prevede 14 mensilità e 7 livelli. Il livello decide il minimo retributivo e gran parte delle voci in busta paga, e da esso dipende anche lo stipendio netto. Questa pagina spiega come è costruito il sistema dei livelli e come il livello si traduce in netto.
+Il CCNL Commercio — Terziario, Distribuzione e Servizi, codice CNEL H011 — prevede 14 mensilità e 7 livelli. Il livello decide il minimo retributivo e gran parte delle voci in busta paga, e da esso dipende anche lo stipendio netto. Questa pagina spiega come è costruito il sistema dei livelli e come il livello si traduce in netto. Per esempio, un aumento lordo di 5.000 € diventa circa 3.820 € netti.
 
 ---
 
@@ -89,6 +89,10 @@ Se qualcosa non torna, la segnalazione va fatta per iscritto all'ufficio del per
 ## Attenzione alle tabelle che trovi online
 
 Un'avvertenza onesta, che riguarda anche noi. Se cerchi "stipendio netto livello commercio" trovi tabelle che per lo stesso livello danno cifre diverse anche di centinaia di euro al mese. Non è (solo) incompetenza: spesso le pagine non dicono **a quale contratto** si riferiscono, mescolano il contratto Confcommercio con altri contratti del terziario, o riportano tabelle di anni precedenti come se fossero attuali — e il rinnovo 2024 prevede aumenti a tranches, con le ultime due a novembre 2026 e febbraio 2027, quindi una tabella senza data è inaffidabile per definizione. CCNL Commercio aumenti 2026: le ultime due tranches del rinnovo 2024 cadono a novembre 2026 e febbraio 2027. Per questo questa pagina hub non pubblica una tabella di minimi: i minimi verificati, con data e contratto di riferimento, apparterranno alle pagine di livello, dove ogni cifra potrà essere controllata una per una. Nel frattempo, la fonte più affidabile per il tuo stipendio resta la tua busta paga — e il tuo contratto, codice CNEL alla mano.
+
+## In sintesi
+
+Il CCNL Commercio (codice CNEL H011) prevede 14 mensilità e 7 livelli; il livello decide il minimo retributivo e gran parte del netto. Un aumento lordo di 5.000 € diventa circa 3.820 € netti, e le tabelle senza data e contratto di riferimento non sono affidabili.
 
 ## Domande frequenti sul CCNL Commercio
 
