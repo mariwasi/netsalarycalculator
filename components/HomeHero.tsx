@@ -8,8 +8,8 @@ export function HomeHero({ calculator }: { calculator: ReactNode }) {
   return (
     <section className="bg-gradient-to-br from-[#004C3F] to-[#0A6B52] px-4 py-6 text-white sm:px-6 sm:py-8">
       <div className="mx-auto w-full max-w-6xl">
-        <div className="grid items-start gap-7 lg:grid-cols-[3fr_5fr]">
-          <div className="min-w-0 space-y-5 lg:self-center">
+        <div className="flex flex-col gap-7 lg:grid lg:grid-cols-[3fr_5fr] lg:items-start">
+          <div className="order-1 min-w-0 space-y-5 lg:order-none lg:col-start-1 lg:row-start-1 lg:self-center">
             <div>
               <h1 id="titolo-calcolo" className="max-w-[660px] text-[1.75rem] leading-[1.15] font-black tracking-tight text-balance sm:text-4xl">
                 Calcolo stipendio netto <span className="text-[#C6F24E]">2026</span>: dal lordo al netto in un minuto
@@ -19,6 +19,9 @@ export function HomeHero({ calculator }: { calculator: ReactNode }) {
               </p>
             </div>
             <GuideAskBox compact />
+          </div>
+          <div className="order-2 min-w-0 lg:order-none lg:col-start-2 lg:row-span-2 lg:row-start-1">{calculator}</div>
+          <div className="order-3 min-w-0 space-y-5 lg:order-none lg:col-start-1 lg:row-start-2">
             <div className="rounded-[18px] border border-white/25 bg-white/10 p-4">
               <p className="text-xs font-bold tracking-wide text-[#C6F24E] uppercase">
                 Esempi di netto mensile · Lombardia, 13 mensilità
@@ -68,7 +71,6 @@ export function HomeHero({ calculator }: { calculator: ReactNode }) {
               </Link>
             </div>
           </div>
-          <div className="min-w-0">{calculator}</div>
         </div>
         <ul className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-bold text-white">
           <li>🤝 Partner affidabili</li>
