@@ -25,7 +25,7 @@ const guideLinks = [
 ];
 
 const ctaClass =
-  "items-center justify-center rounded-full bg-forest px-6 py-2 text-sm font-bold text-white transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-forest-deep hover:shadow-[0_14px_28px_rgba(198,242,78,0.45)] focus-visible:ring-2 focus-visible:ring-[#C6F24E] focus-visible:ring-offset-2 active:translate-y-0 active:scale-[0.98] active:shadow-[0_6px_14px_rgba(0,76,63,0.25)]";
+  "items-center justify-center rounded-full bg-forest py-2 text-sm font-bold text-white transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-forest-deep hover:shadow-[0_14px_28px_rgba(198,242,78,0.45)] focus-visible:ring-2 focus-visible:ring-[#C6F24E] focus-visible:ring-offset-2 active:translate-y-0 active:scale-[0.98] active:shadow-[0_6px_14px_rgba(0,76,63,0.25)]";
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -110,9 +110,9 @@ export function Header() {
           <span className="transition-colors duration-200 group-hover:text-lime">StipendioNetto</span>
         </a>
 
-        <nav className="hidden w-3/5 shrink-0 items-center justify-center gap-4 whitespace-nowrap lg:gap-6 md:flex" aria-label="Sezioni della pagina">
+        <nav className="hidden w-3/5 shrink-0 items-center justify-center gap-2 whitespace-nowrap md:flex lg:gap-6" aria-label="Sezioni della pagina">
           {links.map((link) => (
-            <Link key={link.href} href={link.href} className="whitespace-nowrap text-base font-extrabold text-forest hover:text-lime">
+            <Link key={link.href} href={link.href} className="whitespace-nowrap text-sm font-extrabold text-forest hover:text-lime lg:text-base">
               {link.label}
             </Link>
           ))}
@@ -127,7 +127,7 @@ export function Header() {
             <button
               ref={desktopButtonRef}
               type="button"
-              className="inline-flex items-center gap-1 text-base font-extrabold text-forest hover:text-lime"
+              className="inline-flex items-center gap-1 text-sm font-extrabold text-forest hover:text-lime lg:text-base"
               aria-expanded={guideOpen}
               aria-haspopup="true"
               aria-controls={desktopMenuId}
@@ -157,8 +157,9 @@ export function Header() {
         </nav>
 
         <div className="flex items-center justify-end gap-2 md:w-1/5 md:shrink-0">
-          <Link href="/#calcolatore" className={`hidden sm:inline-flex md:hidden lg:inline-flex ${ctaClass}`}>
-            Vai al calcolatore
+          <Link href="/#calcolatore" className={`inline-flex px-3 sm:px-6 md:px-3 lg:px-6 ${ctaClass}`}>
+            <span className="sm:hidden md:inline lg:hidden">Calcolatore</span>
+            <span className="hidden sm:inline md:hidden lg:inline">Vai al calcolatore</span>
           </Link>
           <button
             type="button"
@@ -223,7 +224,7 @@ export function Header() {
               </div>
             </li>
             <li>
-              <Link href="/#calcolatore" className={`mt-2 inline-flex ${ctaClass}`} onClick={closeMenus}>
+              <Link href="/#calcolatore" className={`mt-2 inline-flex px-6 ${ctaClass}`} onClick={closeMenus}>
                 Vai al calcolatore
               </Link>
             </li>
