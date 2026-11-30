@@ -254,7 +254,7 @@ export function EditorialPage({
       {faqId ? (
         <a
           href={`#${faqId}`}
-          className="fixed right-5 bottom-5 z-50 max-w-[16rem] rounded-2xl border border-[#D8E6DE] bg-white px-4 py-3 text-sm text-[#16302A] shadow-[0_12px_30px_rgba(0,0,0,0.15)]"
+          className="mx-4 mt-6 mb-6 block max-w-[16rem] rounded-2xl border border-[#D8E6DE] bg-white px-4 py-3 text-sm text-[#16302A] shadow-[0_12px_30px_rgba(0,0,0,0.15)] lg:fixed lg:right-5 lg:bottom-5 lg:z-50 lg:m-0"
         >
           <span className="font-semibold text-[#004C3F]">Ciao!</span> Hai domande sullo stipendio netto? La guida ti spiega tutto →
         </a>
