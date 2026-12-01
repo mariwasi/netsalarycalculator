@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { OG_IMAGES, SITE_URL } from "@/lib/seo";
+import CookieConsent from "@/components/CookieConsent";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 
 const inter = Inter({
@@ -41,7 +43,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="it" className={`${inter.variable} h-full antialiased`}>
-      <body className="min-h-full bg-white text-ink">{children}</body>
+      <body className="min-h-full bg-white text-ink">
+        {children}
+        <CookieConsent />
+      </body>
+      <GoogleAnalytics />
     </html>
   );
 }
