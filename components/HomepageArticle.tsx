@@ -6,6 +6,7 @@ const sections = [
   { href: "#esempio-30000", label: "Esempio completo: quanto è il netto di 30.000 euro lordi?" },
   { href: "#come-utilizzare", label: "Come utilizzare il calcolatore dello stipendio netto?" },
   { href: "#affidabilita", label: "Quanto sono affidabili i risultati del calcolatore?" },
+  { href: "#in-sintesi", label: "In sintesi" },
 ];
 
 const heading = "mt-9 border-l-4 border-forest-deep pl-3.5 text-[1.4rem] font-semibold tracking-tight first:mt-0";

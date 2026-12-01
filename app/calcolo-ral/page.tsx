@@ -7,7 +7,7 @@ import { Header } from "@/components/Header";
 import { parseEditorial } from "@/lib/editorial/parse";
 import { OG_IMAGES, SITE_URL } from "@/lib/seo";
 
-const title = "Calcolo RAL 2026: Cos'è la RAL e Come si Converte in Netto";
+const title = "Calcolo RAL 2026: Cos'è e Come si Converte in Netto";
 const description =
   "Calcolo RAL 2026: cos'è la retribuzione annua lorda, cosa include e come si converte in netto. Esempio: RAL 30.000 € → 1.903,85 € al mese.";
 const canonical = `${SITE_URL}/calcolo-ral`;
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical },
   openGraph: { title, description, url: canonical, locale: "it_IT", type: "article", siteName: "StipendioNetto", images: OG_IMAGES },
+  twitter: { card: "summary_large_image", title, description, images: ["/logo.webp"] },
 };
 
 export default function CalcoloRalPage() {

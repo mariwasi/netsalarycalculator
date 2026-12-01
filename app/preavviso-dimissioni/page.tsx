@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical },
   openGraph: { title, description, url: canonical, locale: "it_IT", type: "article", siteName: "StipendioNetto", images: OG_IMAGES },
+  twitter: { card: "summary_large_image", title, description, images: ["/logo.webp"] },
 };
 
 export default function PreavvisoDimissioniPage() {

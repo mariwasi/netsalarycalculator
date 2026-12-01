@@ -22,19 +22,29 @@ export const metadata: Metadata = {
     siteName: "StipendioNetto",
     images: OG_IMAGES,
   },
+  twitter: { card: "summary_large_image", title, description, images: ["/logo.webp"] },
 };
 
-const faqStructuredData = {
+const structuredData = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: guideFaq.map((item) => ({
-    "@type": "Question",
-    name: item.question,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: item.answer,
+  "@graph": [
+    {
+      "@type": "Article",
+      headline: "Come si calcola lo stipendio netto",
+      inLanguage: "it",
     },
-  })),
+    {
+      "@type": "FAQPage",
+      mainEntity: guideFaq.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
+    },
+  ],
 };
 
 export default function ComeSiCalcolaStipendioNettoPage() {
@@ -42,7 +52,7 @@ export default function ComeSiCalcolaStipendioNettoPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <Header />
       <main id="inizio">
