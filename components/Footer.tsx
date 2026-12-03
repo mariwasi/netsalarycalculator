@@ -1,16 +1,9 @@
 import Link from "next/link";
 
-const futurePages = [
-  "Contributi INPS",
-  "Addizionali locali",
-  "Detrazioni in busta paga",
-  "Mensilità e contratto",
-];
-
 export function Footer() {
   return (
     <footer className="bg-forest text-mint-soft">
-      <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
+      <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-2">
         <div>
           <p className="flex items-center gap-3 text-lg font-semibold text-white">
             <img src="/logo-footer.svg" alt="StipendioNetto" width={48} height={48} className="h-12 w-12 rounded-full" />
@@ -68,19 +61,6 @@ export function Footer() {
                 Metodologia
               </Link>
             </li>
-          </ul>
-        </div>
-        <div>
-          <p className="text-sm font-semibold text-white">Pagine in preparazione</p>
-          <ul className="mt-2 space-y-2 text-sm">
-            {futurePages.map((page) => (
-              <li key={page} className="flex items-center justify-between gap-3">
-                <span>{page}</span>
-                <span className="rounded-full bg-white/10 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-lime uppercase">
-                  Presto
-                </span>
-              </li>
-            ))}
           </ul>
         </div>
       </div>
