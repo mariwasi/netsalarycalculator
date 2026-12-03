@@ -82,7 +82,7 @@ RAL 28.000 € = 23.549,31 € netti l'anno; 1.962,44 € con 12, 1.811,49 € c
 
 ## Importi vicini e guida alla RAL
 
-Se la tua RAL non è 28.000 €, i valori vicini sono: RAL 25.000 € → 1.667,93 € al mese (pagina in preparazione); [RAL 30.000 € → 1.903,85 € al mese](/stipendio-netto-ral-30000/) (Lombardia, 13 mensilità, nessun familiare a carico). Per capire cos'è la RAL, cosa include e come si converte in netto in cinque passaggi, leggi la guida [calcolo RAL](/calcolo-ral/); per applicare il calcolo alla tua RAL, alla tua regione e alle tue mensilità, usa il [calcolatore dello stipendio netto](/) e confronta il dettaglio voce per voce con l'esempio di questa pagina.
+Se la tua RAL non è 28.000 €, i valori vicini sono: [RAL 25.000 € → 1.667,93 € al mese](/stipendio-netto-ral-25000/); [RAL 30.000 € → 1.903,85 € al mese](/stipendio-netto-ral-30000/) (Lombardia, 13 mensilità, nessun familiare a carico). Per capire cos'è la RAL, cosa include e come si converte in netto in cinque passaggi, leggi la guida [calcolo RAL](/calcolo-ral/); per applicare il calcolo alla tua RAL, alla tua regione e alle tue mensilità, usa il [calcolatore dello stipendio netto](/) e confronta il dettaglio voce per voce con l'esempio di questa pagina.
 
 ## Domande frequenti su RAL 28.000 €
 
