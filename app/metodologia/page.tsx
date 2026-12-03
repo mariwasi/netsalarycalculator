@@ -36,7 +36,7 @@ export default function MetodologiaPage() {
             { value: "541,35 €", label: "Detrazione figlio nell'esempio", tone: "dark" },
           ]}
           chips={["RAL", "− contributi INPS", "− IRPEF netta", "− addizionali regionali e comunali", "+ trattamento integrativo"]}
-          callout="Stipendio netto = RAL − contributi INPS − IRPEF netta − addizionali regionali e comunali + trattamento integrativo"
+          callout="Ogni passaggio usa le regole 2026 e gli importi dell'esempio sono ricalcolabili a mano con la formula qui sopra."
         />
       </main>
       <Footer />

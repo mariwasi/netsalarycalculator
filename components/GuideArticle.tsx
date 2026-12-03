@@ -25,7 +25,7 @@ export const guideFaq = [
   {
     question: "Posso calcolare il netto per la mia situazione specifica?",
     answer:
-      "Sì: il calcolatore in homepage applica tutti i passaggi di questa guida alla tua RAL, regione, mensilità e familiari a carico. Per gli orari ridotti il netto non scala in proporzione alle ore: le detrazioni per lavoro dipendente e il cuneo fiscale restano intere, quindi dimezzare le ore fa scendere il netto meno della metà. Per i contratti collettivi, le pagine dedicate sono il CCNL Metalmeccanico e il CCNL Commercio.",
+      "Sì: con il calcolatore in homepage calcola stipendio netto per la tua situazione: applica tutti i passaggi di questa guida alla tua RAL, regione, mensilità e familiari a carico. Per gli orari ridotti il netto non scala in proporzione alle ore: le detrazioni per lavoro dipendente e il cuneo fiscale restano intere, quindi dimezzare le ore fa scendere il netto meno della metà. Per i contratti collettivi, le pagine dedicate sono il CCNL Metalmeccanico e il CCNL Commercio.",
   },
 ] as const;
 
@@ -75,29 +75,43 @@ function P({ children }: { children: ReactNode }) {
   return <p className="mb-3 text-base leading-relaxed text-[#334155]">{children}</p>;
 }
 
+function isAmount(text: string): boolean {
+  return text.includes("€");
+}
+
 function DataTable({ headers, rows }: { headers: string[]; rows: string[][] }) {
+  const amountCols = headers.map((_, col) => rows.some((row) => row[col] && isAmount(row[col])));
   return (
-    <div className="my-4 overflow-x-auto">
-      <table className="w-full border-collapse text-sm">
+    <div className="table-scroll my-4 overflow-x-auto">
+      <table className="w-full min-w-[560px] border-collapse text-sm">
         <thead>
           <tr>
-            {headers.map((header) => (
-              <th key={header} className="border-b border-[#D8E6DE] bg-[#F1F5F9] px-3 py-2 text-left font-bold text-[#16302A]">
+            {headers.map((header, index) => (
+              <th
+                key={header}
+                className={`border-b border-[#D8E6DE] bg-[#E2EDE6] px-3 py-2 font-bold text-[#16302A] ${amountCols[index] ? "text-right tabular-nums" : "text-left"}`}
+              >
                 {header}
               </th>
             ))}
           </tr>
         </thead>
         <tbody>
-          {rows.map((row) => (
-            <tr key={row.join("|")}>
-              {row.map((cell) => (
-                <td key={cell} className="border-b border-[#D8E6DE] px-3 py-2 text-left text-[#334155]">
-                  {cell}
-                </td>
-              ))}
-            </tr>
-          ))}
+          {rows.map((row, rowIndex) => {
+            const isLombardia = row[0]?.trim() === "Lombardia";
+            return (
+              <tr key={row.join("|")} className={isLombardia ? "bg-[#EAF7C8]" : rowIndex % 2 === 1 ? "bg-[#F8FBF9]" : undefined}>
+                {row.map((cell, cellIndex) => (
+                  <td
+                    key={cell}
+                    className={`border-b border-[#D8E6DE] px-3 py-2 text-[#334155] ${amountCols[cellIndex] ? "text-right tabular-nums" : "text-left"} ${isLombardia && cellIndex === row.length - 1 ? "font-bold text-[#16302A]" : ""}`}
+                  >
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>
@@ -110,18 +124,19 @@ export function GuideArticle() {
       <style>{`
         .guide-faq summary { list-style: none; }
         .guide-faq summary::-webkit-details-marker { display: none; }
-        .guide-faq summary::after { content: " +"; color: #00695C; font-weight: 900; }
-        .guide-faq details[open] summary::after { content: " −"; }
+        .guide-example-table thead th { background-color: #E2EDE6; }
+        .guide-example-table tbody tr:nth-child(even) { background-color: #F8FBF9; }
+        .guide-example-table td:last-child, .guide-example-table th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
       `}</style>
       <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6">
-        <section className="rounded-[28px] bg-gradient-to-br from-[#004C3F] to-[#0A6B52] px-6 py-8 text-white sm:px-9">
+        <section className="rounded-[28px] bg-gradient-to-br from-[#004C3F] to-[#0A6B52] px-6 pt-8 pb-10 text-white sm:px-9">
           <p className="mb-3 text-sm text-[#9FD8C2]">
             <Link href="/" className="text-[#CDE8DC] hover:underline">
               Homepage
             </Link>
             {" / Come si calcola lo stipendio netto"}
           </p>
-          <h1 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-[2.1rem] sm:leading-tight">
+          <h1 className="max-w-3xl text-3xl font-semibold tracking-tight text-balance sm:text-[2.1rem] sm:leading-tight">
             Come si calcola lo stipendio netto
           </h1>
           <p className="mt-3 max-w-3xl text-base text-[#CDE8DC]">{formula}</p>
@@ -173,7 +188,7 @@ export function GuideArticle() {
             Come si calcola lo stipendio netto: la guida completa 2026
           </H2>
           <P>
-            Sapere come si arriva dal lordo al netto non serve solo a controllare la busta paga: serve a valutare un&apos;offerta di lavoro, a capire quanto vale davvero un aumento e a non farsi sorprendere dal conguaglio di fine anno. In questa guida percorriamo il calcolo stipendio netto completo, passaggio per passaggio, con le regole in vigore nel 2026 e due esempi numerici svolti fino all&apos;ultimo centesimo. Per esempio, con RAL 30.000 € in Lombardia e 13 mensilità il netto è 1.903,85 € al mese. La formula, in sintesi, è questa:
+            Sapere come si calcola lo stipendio netto non serve solo a controllare la busta paga: serve a valutare un&apos;offerta di lavoro, a capire quanto vale davvero un aumento e a non farsi sorprendere dal conguaglio di fine anno. In questa guida percorriamo il calcolo dello stipendio netto completo, passaggio per passaggio, con le regole in vigore nel 2026 e due esempi numerici svolti fino all&apos;ultimo centesimo. Per esempio, con RAL 30.000 € in Lombardia e 13 mensilità il netto è 1.903,85 € al mese. La formula, in sintesi, è questa:
           </P>
           <P>
             <strong className="text-[#16302A]">{formula}</strong>
@@ -368,8 +383,8 @@ export function GuideArticle() {
               Esempio 1: RAL 30.000 euro, Lombardia, 13 mensilità
             </H2>
             <P>Il percorso completo per il caso più comune (tempo indeterminato, nessun familiare a carico):</P>
-            <div className="my-4 overflow-x-auto">
-              <table className="w-full border-collapse text-sm">
+            <div className="table-scroll my-4 overflow-x-auto">
+              <table className="guide-example-table w-full min-w-[560px] border-collapse text-sm">
                 <thead>
                   <tr>
                     <th className="border-b border-[#D8E6DE] bg-[#F1F5F9] px-3 py-2 text-left font-bold">Passaggio</th>
@@ -427,8 +442,8 @@ export function GuideArticle() {
               Esempio 2: RAL 45.000 euro, Piemonte, un figlio di 25 anni a carico
             </H2>
             <P>Un caso con secondo scaglione e detrazione per figlio, dove si vede all&apos;opera la riduzione proporzionale dell&apos;articolo 12:</P>
-            <div className="my-4 overflow-x-auto">
-              <table className="w-full border-collapse text-sm">
+            <div className="table-scroll my-4 overflow-x-auto">
+              <table className="guide-example-table w-full min-w-[560px] border-collapse text-sm">
                 <thead>
                   <tr>
                     <th className="border-b border-[#D8E6DE] bg-[#F1F5F9] px-3 py-2 text-left font-bold">Passaggio</th>
@@ -560,11 +575,27 @@ export function GuideArticle() {
           <H2 id="domande-frequenti-sulla-guida">Domande frequenti sulla guida</H2>
           <div className="guide-faq mt-4">
             {guideFaq.map((item) => (
-              <details key={item.question} className="mb-2.5 rounded-[14px] border border-[#D8E6DE] bg-white px-4 py-3.5">
-                <summary className="cursor-pointer font-extrabold text-[#16302A]">{item.question}</summary>
+              <details key={item.question} className="group mb-2.5 rounded-[14px] border-2 border-[#BFE3CF] bg-white px-5 py-4">
+                <summary className="cursor-pointer list-none font-extrabold text-[#16302A]">
+                  <span className="flex items-center justify-between gap-4">
+                    {item.question}
+                    <span
+                      aria-hidden="true"
+                      className="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-[#00695C] text-lg leading-none font-black text-[#00695C] group-open:hidden"
+                    >
+                      +
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="hidden h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-[#00695C] text-lg leading-none font-black text-[#00695C] group-open:grid"
+                    >
+                      −
+                    </span>
+                  </span>
+                </summary>
                 {item.question === "Posso calcolare il netto per la mia situazione specifica?" ? (
                   <p className="mt-2.5 text-base leading-relaxed text-[#334155]">
-                    Sì: il <Link href="/" className="text-[#00695C] underline decoration-[#00695C] underline-offset-2 transition duration-200 hover:text-lime hover:decoration-lime hover:decoration-2">calcolatore in homepage</Link> applica tutti i passaggi di questa guida alla tua RAL, regione, mensilità e familiari a carico. Per gli orari ridotti il netto non scala in proporzione alle ore: le detrazioni per lavoro dipendente e il cuneo fiscale restano intere, quindi dimezzare le ore fa scendere il netto meno della metà. Per i contratti collettivi, le pagine dedicate sono il <Link href="/ccnl-metalmeccanico" className="text-[#00695C] underline decoration-[#00695C] underline-offset-2 transition duration-200 hover:text-lime hover:decoration-lime hover:decoration-2">CCNL Metalmeccanico</Link> e il <Link href="/ccnl-commercio" className="text-[#00695C] underline decoration-[#00695C] underline-offset-2 transition duration-200 hover:text-lime hover:decoration-lime hover:decoration-2">CCNL Commercio</Link>.
+                    Sì: con il <Link href="/" className="text-[#00695C] underline decoration-[#00695C] underline-offset-2 transition duration-200 hover:text-lime hover:decoration-lime hover:decoration-2">calcolatore in homepage</Link> calcola stipendio netto per la tua situazione: applica tutti i passaggi di questa guida alla tua RAL, regione, mensilità e familiari a carico. Per gli orari ridotti il netto non scala in proporzione alle ore: le detrazioni per lavoro dipendente e il cuneo fiscale restano intere, quindi dimezzare le ore fa scendere il netto meno della metà. Per i contratti collettivi, le pagine dedicate sono il <Link href="/ccnl-metalmeccanico" className="text-[#00695C] underline decoration-[#00695C] underline-offset-2 transition duration-200 hover:text-lime hover:decoration-lime hover:decoration-2">CCNL Metalmeccanico</Link> e il <Link href="/ccnl-commercio" className="text-[#00695C] underline decoration-[#00695C] underline-offset-2 transition duration-200 hover:text-lime hover:decoration-lime hover:decoration-2">CCNL Commercio</Link>.
                   </p>
                 ) : (
                   <p className="mt-2.5 text-base leading-relaxed text-[#334155]">{item.answer}</p>
@@ -576,7 +607,7 @@ export function GuideArticle() {
       </div>
       <a
         href="#domande-frequenti-sulla-guida"
-        className="mx-4 mt-6 mb-6 block max-w-[16rem] rounded-2xl border border-[#D8E6DE] bg-white px-4 py-3 text-sm text-[#16302A] shadow-[0_12px_30px_rgba(0,0,0,0.15)] lg:fixed lg:right-5 lg:bottom-5 lg:z-50 lg:m-0"
+        className="help-pill-lift mx-4 mt-6 mb-6 block max-w-[16rem] rounded-2xl border border-[#D8E6DE] bg-white px-4 py-3 text-sm text-[#16302A] shadow-[0_12px_30px_rgba(0,0,0,0.15)] lg:fixed lg:right-5 lg:bottom-5 lg:z-50 lg:m-0"
       >
         <span className="font-semibold text-[#004C3F]">Ciao!</span> Hai domande sullo stipendio netto? La guida ti spiega tutto →
       </a>

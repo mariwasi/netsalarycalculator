@@ -29,7 +29,7 @@ export default function ScaglioniIrpef2026Page() {
       <main id="inizio">
         <EditorialPage
           doc={doc}
-          subline="Gli scaglioni IRPEF 2026 sono tre: 23% fino a 28.000 euro, 33% tra 28.000 e 50.000 euro, 43% oltre i 50.000 euro."
+          subline="Tre aliquote: 23% fino a 28.000 euro, 33% fino a 50.000 euro, 43% oltre. Ecco la tabella, il confronto con il 2025 e gli esempi."
           stats={[
             { value: "23% · 33% · 43%", label: "Gli scaglioni IRPEF 2026 sono tre", tone: "dark" },
             { value: "440 euro", label: "per i redditi dai 50.000 euro in su", tone: "lime" },

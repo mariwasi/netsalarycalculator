@@ -3,11 +3,11 @@
 > Title tag: CCNL Metalmeccanico 2026: Livelli e Stipendio Netto
 > Meta description: Scopri i livelli del CCNL Metalmeccanico industria, i minimi retributivi, gli scatti di anzianità e come stimare lo stipendio netto.
 
-# CCNL Metalmeccanico: livelli, mansioni e stipendio netto — la guida hub
+# CCNL Metalmeccanico: livelli, mansioni e stipendio netto
 
-Se lavori in un'azienda metalmeccanica, quasi tutto quello che conta nella tua busta paga passa da una sigla: il tuo livello — non è un voto, e non è un'etichetta decorativa. Sono nove livelli (D1–A1), con minimi di giugno 2026 da 1.784,94 € (D1) a 2.907,01 € (A1). È la riga che decide la tua paga base, e da quella riga discendono straordinari, tredicesima, TFR e persino la durata del [preavviso](/preavviso-dimissioni/) se un giorno ti dimetti. Questa pagina è la mappa della scala: come è fatta, che lavoro corrisponde a ciascun gradino, e perché lo stipendio netto cambia quando il livello cambia — e perché, a parità di livello, due colleghi possono portare a casa cifre diverse.
+Se lavori in un'azienda metalmeccanica, il CCNL Metalmeccanico decide quasi tutto quello che conta nella tua busta paga, attraverso una sigla: il tuo livello — non è un voto, e non è un'etichetta decorativa. Sono nove livelli (D1–A1), con minimi di giugno 2026 da 1.784,94 € (D1) a 2.907,01 € (A1). È la riga che decide la tua paga base, e da quella riga discendono straordinari, tredicesima, TFR e persino la durata del [preavviso](/preavviso-dimissioni/) se un giorno ti dimetti. Questa pagina è la mappa della scala: come è fatta, che lavoro corrisponde a ciascun gradino, e perché lo stipendio netto cambia quando il livello cambia — e perché, a parità di livello, due colleghi possono portare a casa cifre diverse.
 
-Questa è una pagina hub: spiega il sistema dei livelli e come si calcola il netto da ogni minimo. Le pagine dedicate a ciascun livello, con il calcolo del netto passo passo per quella posizione, sono in preparazione. Non è una tabella stipendi, perché una tabella da sola inganna: il minimo contrattuale è un lordo mensile, e tra quel lordo e il netto c'è un percorso intero di contributi, imposte e detrazioni.
+Questa è una pagina guida: spiega il sistema dei livelli e come si calcola il netto da ogni minimo. Le pagine dedicate a ciascun livello, con il calcolo del netto passo passo per quella posizione, sono in preparazione. Non è una tabella stipendi, perché una tabella da sola inganna: il minimo contrattuale è un lordo mensile, e tra quel lordo e il netto c'è un percorso intero di contributi, imposte e detrazioni.
 
 ## Quale metalmeccanico? Prima di tutto, il contratto giusto
 

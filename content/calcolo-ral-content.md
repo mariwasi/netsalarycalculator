@@ -5,7 +5,7 @@
 
 # Calcolo RAL: cos'è la Retribuzione Annua Lorda e come si converte in netto (2026)
 
-La RAL è la **retribuzione annua lorda**: lo stipendio lordo di un anno intero, prima di contributi e imposte. Si calcola così: **RAL = retribuzione lorda mensile × numero di mensilità**. Con una RAL di 30.000 €, in Lombardia e con 13 mensilità, lo stipendio netto è **24.750,10 € l'anno, cioè 1.903,85 € al mese**. Questa guida spiega il calcolo RAL passo passo — cos'è la RAL, cosa include e come si arriva al netto mensile — e per il tuo caso usa il [calcolatore dello stipendio netto](/) con la tua RAL, la tua regione e le tue mensilità: il risultato arriva in un minuto, con il dettaglio voce per voce.
+La RAL è la **retribuzione annua lorda**: lo stipendio lordo di un anno intero, prima di contributi e imposte. Si calcola così: **RAL = retribuzione lorda mensile × numero di mensilità**. Con una RAL di 30.000 €, in Lombardia e con 13 mensilità, lo stipendio netto è **24.750,10 € l'anno, cioè 1.903,85 € al mese**. Questa guida spiega il calcolo della RAL passo passo — cos'è la RAL, cosa include e come si arriva al netto mensile — e per il tuo caso usa il [calcolatore dello stipendio netto](/) con la tua RAL, la tua regione e le tue mensilità: il risultato arriva in un minuto, con il dettaglio voce per voce.
 
 Gli esempi di questa pagina usano sempre le stesse ipotesi, dichiarate una volta sola qui: dipendente del settore privato, contratto a tempo indeterminato, anno intero, residenza in Lombardia, 13 mensilità, nessun familiare a carico, regole in vigore nel 2026. Il bonus di 1.200 € (trattamento integrativo) è incluso dove spetta; l'addizionale comunale è una stima dello 0,5%, perché l'aliquota vera dipende dal Comune. Se la tua situazione è diversa — un'altra regione, 14 mensilità, figli a carico — i numeri cambiano, ma il metodo resta lo stesso.
 
@@ -37,7 +37,7 @@ Restano fuori dalla RAL:
 
 Questo elenco spiega perché moltiplicare per 13 la busta paga di un mese "buono" — con straordinari o un premio — sovrastima la RAL: le voci variabili non fanno parte della retribuzione annua pattuita.
 
-## La formula della RAL
+## La formula del calcolo RAL
 
 La formula è una sola riga:
 
@@ -104,13 +104,13 @@ Tutti i valori sono per un dipendente privato, tempo indeterminato, senza famili
 
 ## 12, 13 o 14 mensilità: cosa cambia (e cosa no)
 
-Il netto **annuo** non cambia con il numero di mensilità: IRPEF e contributi si calcolano sul reddito annuo, e il conguaglio di dicembre allinea tutto. Cambia solo la divisione: lo stesso netto annuo diviso per 14 dà rate più basse che diviso per 13. La tredicesima (e la quattordicesima) non sono un "extra" sopra la RAL: sono dentro la RAL, come dice la formula.
+Il netto da RAL non cambia con il numero di mensilità: IRPEF e contributi si calcolano sul reddito annuo, e il conguaglio di dicembre allinea tutto. Cambia solo la divisione: lo stesso netto annuo diviso per 14 dà rate più basse che diviso per 13. La tredicesima (e la quattordicesima) non sono un "extra" sopra la RAL: sono dentro la RAL, come dice la formula.
 
 L'errore da evitare è dividere per 12 quando hai 13 o 14 mensilità: 24.750,10 € / 12 = 2.062,51 € è un numero che non compare su nessuna busta paga. Il numero di mensilità dipende dal contratto: il [CCNL Metalmeccanico](/ccnl-metalmeccanico/) ne prevede 13, il [CCNL Commercio](/ccnl-commercio/) ne prevede 14. La tredicesima è una mensilità aggiuntiva, tassata come le altre: la pagina sulla [busta paga](/busta-paga/) la cita tra le voci del cedolino.
 
 ## Calcolo inverso: dal netto alla RAL
 
-Il calcolo inverso — "voglio 2.000 € netti al mese, che RAL mi serve?" — non ha una formula chiusa: le detrazioni dipendono dal reddito complessivo, che dipende dalla RAL stessa. Si procede per tentativi: si prova una RAL, si calcola il netto, si aggiusta. La scorciatoia "netto diviso 0,68" che gira in rete è solo una regola approssimata e sbaglia di centinaia di euro.
+Il calcolo inverso, cioè il calcolo netto da RAL al contrario — "voglio 2.000 € netti al mese, che RAL mi serve?" — non ha una formula chiusa: le detrazioni dipendono dal reddito complessivo, che dipende dalla RAL stessa. Si procede per tentativi: si prova una RAL, si calcola il netto, si aggiusta. La scorciatoia "netto diviso 0,68" che gira in rete è solo una regola approssimata e sbaglia di centinaia di euro.
 
 Come orientamento, le stime pubblicate indicano che per circa **2.000 € netti al mese servono circa 34.000–36.000 € di RAL** — un intervallo, non una cifra esatta, perché il risultato dipende da regione, familiari a carico e mensilità. Il modo affidabile è provare: inserisci una RAL nel [calcolatore dello stipendio netto](/) con la tua regione e le tue mensilità, leggi il netto mensile, e aggiusta finché non trovi il tuo. Il percorso completo dal lordo al netto, con tredicesima e conguaglio, è nella [guida al calcolo dello stipendio netto](/come-si-calcola-stipendio-netto/).
 
@@ -148,6 +148,10 @@ La RAL è il lordo annuo, mensilità incluse; il netto si ottiene togliendo INPS
 ### Come si calcola la RAL?
 
 **RAL = retribuzione lorda mensile × numero di mensilità.** Se conosci la RAL e vuoi la mensilità lorda, dividi: 30.000 € / 13 = 2.307,69 € al mese. Il numero di mensilità dipende dal CCNL: 13 per il Metalmeccanico, 14 per il Commercio.
+
+### La RAL è lorda o netta?
+
+Lorda: la RAL è la retribuzione annua lorda, cioè lo stipendio lordo di un anno intero prima di contributi e imposte. Il netto è quello che resta dopo INPS 9,19%, IRPEF a scaglioni e addizionali, più l'eventuale bonus di 1.200 €. Con una RAL di 30.000 €, ad esempio, il netto è 24.750,10 € l'anno.
 
 ### La RAL include la tredicesima (e la quattordicesima)?
 

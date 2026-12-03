@@ -30,12 +30,12 @@ export function HomepageArticle() {
         </nav>
         <div className="mt-5 rounded-[20px] border border-line bg-white px-5 py-8 text-[15px] leading-7 text-ink shadow-[0_8px_28px_rgba(0,76,63,0.05)] sm:px-10">
           <h2 className="text-[1.75rem] leading-snug font-bold tracking-tight">
-            Calcolo stipendio netto 2026: da lordo a netto in un minuto
+            Calcolo stipendio netto: come funziona il calcolatore
           </h2>
           <article>
             <h2 id="che-cos-e" className={heading}>Che cos’è lo stipendio netto?</h2>
             <p className="mt-2">
-              Lo stipendio netto è la somma che resta dopo i contributi previdenziali a carico del lavoratore e le imposte trattenute dal datore di lavoro. Non coincide con la RAL e, in una busta paga vera, può cambiare da un mese all’altro per premi, assenze, benefit o conguagli. Questa guida spiega lo stipendio lordo netto: quanto del lordo diventa netto e perché.
+              Lo stipendio netto è la somma che resta dopo i contributi previdenziali a carico del lavoratore e le imposte trattenute dal datore di lavoro. Non coincide con la RAL e, in una busta paga vera, può cambiare da un mese all’altro per premi, assenze, benefit o conguagli. Questa guida spiega quanto del lordo diventa netto e perché.
             </p>
             <p className="mt-2">
               Questo sito stima un anno intero di lavoro dipendente privato e poi lo divide per il numero di mensilità scelto. È un ordine di grandezza, utile per confrontare una RAL, non un cedolino.
@@ -173,7 +173,7 @@ export function HomepageArticle() {
               </table>
             </div>
             <p className="mt-3">
-              Il calcolo dello stipendio netto mensile è immediato: dividi il netto annuo per il numero di mensilità del tuo contratto (24.750,10 € ÷ 13 = 1.903,85 €).
+              Il calcolo netto da lordo è immediato: dividi il netto annuo per il numero di mensilità del tuo contratto (24.750,10 € ÷ 13 = 1.903,85 €).
             </p>
             <p className="mt-2">
               Nota come il netto finale, pari all’82,5% del lordo, sia molto più alto di quanto suggerirebbe la sola aliquota del 23%: detrazioni e bonus valgono insieme oltre 4.200 euro l’anno.
@@ -213,7 +213,27 @@ export function HomepageArticle() {
               </table>
             </div>
             <p className="mt-3">
-              Per il calcolo stipendio netto mensile di altre RAL, le pagine dedicate (RAL 25.000, RAL 35.000, RAL 40.000, RAL 50.000) sono in preparazione. Nella{" "}
+              Per il calcolo stipendio netto mensile di altre RAL, vedi le pagine dedicate:{" "}
+              <a href="/stipendio-netto-ral-25000/" className="text-forest-deep underline underline-offset-2 hover:text-forest">
+                RAL 25.000 €
+              </a>
+              ,{" "}
+              <a href="/stipendio-netto-ral-35000/" className="text-forest-deep underline underline-offset-2 hover:text-forest">
+                RAL 35.000 €
+              </a>
+              ,{" "}
+              <a href="/stipendio-netto-ral-40000/" className="text-forest-deep underline underline-offset-2 hover:text-forest">
+                RAL 40.000 €
+              </a>
+              ,{" "}
+              <a href="/stipendio-netto-ral-45000/" className="text-forest-deep underline underline-offset-2 hover:text-forest">
+                RAL 45.000 €
+              </a>{" "}
+              e{" "}
+              <a href="/stipendio-netto-ral-50000/" className="text-forest-deep underline underline-offset-2 hover:text-forest">
+                RAL 50.000 €
+              </a>
+              . Nella{" "}
               <a href="/come-si-calcola-stipendio-netto/" className="text-forest-deep underline underline-offset-2 hover:text-forest">
                 guida completa al calcolo
               </a>{" "}
@@ -233,7 +253,7 @@ export function HomepageArticle() {
               Puoi calcolare stipendio netto mensile anche per un secondo lavoro o un’offerta: cambia la RAL e confronta i due netti.
             </p>
             <p className="mt-2">
-              Le tre schede di confronto usano le stesse impostazioni e cambiano soltanto la RAL. I dati restano nel browser e non vengono inviati a un server.
+              Le tre schede di confronto usano le stesse impostazioni e cambiano soltanto la RAL. Questo calcolatore stipendio netto non invia i tuoi dati a nessun server: tutto resta nel browser.
             </p>
           </article>
 

@@ -5,7 +5,7 @@
 
 # Preavviso dimissioni: come funziona, da quando decorre e quanto ti costa saltarlo
 
-Hai deciso di lasciare il lavoro e la prima domanda che ti fanno al colloquio nuovo è sempre la stessa: “da quando saresti disponibile?”. La risposta dipende dal **preavviso di dimissioni**: il periodo che deve passare tra la comunicazione delle dimissioni e l'ultimo giorno di lavoro. La durata la decide il tuo CCNL in base a livello e anzianità, e i giorni si contano in giorni di calendario (art. 2118 c.c.). Non è un numero unico uguale per tutti, e sbagliare il conto può costarti una trattenuta nell'ultima busta paga — in questa pagina trovi come funziona, da che cosa dipende la sua durata, come si contano i giorni, che cosa succede se non lo rispetti e che cosa ti spetta alla fine del rapporto, con esempi in euro calcolati sul caso che usiamo in tutto il sito.
+Hai deciso di lasciare il lavoro e la prima domanda che ti fanno al colloquio nuovo è sempre la stessa: “da quando saresti disponibile?”. La risposta dipende dal **preavviso dimissioni**: il periodo che deve passare tra la comunicazione delle dimissioni e l'ultimo giorno di lavoro. La durata la decide il tuo CCNL in base a livello e anzianità, e i giorni si contano in giorni di calendario (art. 2118 c.c.). Non è un numero unico uguale per tutti, e sbagliare il conto può costarti una trattenuta nell'ultima busta paga — in questa pagina trovi come funziona, da che cosa dipende la sua durata, come si contano i giorni, che cosa succede se non lo rispetti e che cosa ti spetta alla fine del rapporto, con esempi in euro calcolati sul caso che usiamo in tutto il sito.
 
 ## Cos'è il preavviso e perché esiste
 
@@ -16,7 +16,7 @@ lavoro per organizzarsi: trovare un sostituto, passargli le consegne, riorganizz
 i turni. Vale anche al contrario: se è l'azienda a licenziarti (senza giusta causa),
 deve darti lo stesso tipo di preavviso, o pagarti l'indennità corrispondente.
 
-Due punti da fissare subito, perché sono quelli su cui si sbaglia di più:
+Nelle dimissioni volontarie preavviso e decorrenza sono i due elementi da fissare subito, perché sono quelli su cui si sbaglia di più:
 
 - **Le dimissioni sono un atto unilaterale.** Una volta comunicate con la procedura
   corretta, sono efficaci anche se il datore di lavoro non è d'accordo e non le
@@ -58,7 +58,7 @@ ipotesi, una media.
 
 ## Come si contano i giorni: calendario, non giorni lavorativi
 
-Di regola i giorni di preavviso sono **giorni di calendario**: si contano tutti,
+Di regola i giorni preavviso dimissioni sono **giorni di calendario**: si contano tutti,
 sabati, domeniche e festivi compresi. Quindici giorni di preavviso sono circa due
 settimane di vita reale, non tre settimane lavorative. Alcuni contratti fanno
 eccezione e contano i giorni di lavoro effettivo: un altro motivo per leggere il
@@ -104,7 +104,7 @@ Nota la differenza: a parità di 30 giorni di preavviso, nel secondo caso lasci
 l'azienda più di un mese dopo la comunicazione, perché le due settimane di attesa
 si sommano ai 30 giorni. È il motivo per cui, quando tratti la data di ingresso
 nel nuovo lavoro, devi comunicare la data di fine rapporto, non la data delle
-dimissioni.
+dimissioni. Il calcolo preavviso dimissioni va fatto sempre sulla decorrenza del tuo CCNL, non sulla data della comunicazione: è la decorrenza a fissare l'ultimo giorno di lavoro.
 
 ## Cosa succede durante il preavviso
 
@@ -292,7 +292,10 @@ casi, non va mai interpretato come normalità.
 7. All'uscita, controlla l'ultima busta voce per voce: mensilità, ferie, ratei,
    TFR, conguaglio ed eventuale trattenuta per il preavviso.
 
-## Domande frequenti sul preavviso di dimissioni
+## Domande frequenti sul preavviso dimissioni
+
+### Quanto preavviso per dimissioni devo dare?
+Dipende dal tuo CCNL, dal livello e dall'anzianità: non esiste un numero unico — per alcuni contratti sono 15 giorni, per altri tre mesi o più. I tuoi giorni sono nella tabella del tuo contratto: trovali con CCNL e livello dalla testata della busta paga.
 
 ### Quanti giorni di preavviso devo dare per dimettermi?
 Dipende dal tuo CCNL, dal livello e dall'anzianità di servizio. Non esiste un

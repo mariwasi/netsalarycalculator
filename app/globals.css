@@ -70,3 +70,21 @@ body {
     animation: none;
   }
 }
+
+/* Tables: subtle right-edge fade below 640px so a horizontally scrolling
+   table signals that more columns lie to the right. */
+@media (max-width: 640px) {
+  .table-scroll {
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 88%, transparent 100%);
+  }
+}
+
+/* Floating help pills (help bubble, editorial "Ciao!" card): while the
+   cookie banner is visible, lift them clear above it instead of letting
+   the banner cover them. Desktop only — below lg the pills are in-flow. */
+@media (min-width: 1024px) {
+  html[data-cookie-banner="visible"] .help-pill-lift {
+    bottom: 6.25rem !important;
+  }
+}

@@ -3,13 +3,13 @@
 > Title tag: RAL 28000 Stipendio Netto: Quanto è il Netto al Mese (2026)
 > Meta description: RAL 28.000 €: lo stipendio netto è 1.811,49 € al mese (23.549,31 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità, esempio completo.
 
-# RAL 28.000 €: quanto è lo stipendio netto al mese?
+# RAL 28000 stipendio netto: quanto è il netto al mese?
 
-Con una **RAL di 28.000 €** lo stipendio netto è **1.811,49 € al mese** (23.549,31 € l'anno) in Lombardia, con 13 mensilità. Detto in un'altra forma: **28000 euro lordi quanto sono netti?** 1.811,49 € al mese, con le ipotesi dichiarate qui sotto. Se la tua regione o le tue mensilità sono diverse, il numero cambia di poco: la tabella per regione e quella per mensilità, più sotto, danno il valore esatto per il tuo caso, e per qualsiasi altra RAL puoi usare il [calcolatore dello stipendio netto](/) con la tua regione e le tue mensilità.
+**Ral 28000 stipendio netto: 1.811,49 € al mese** (23.549,31 € l'anno) in Lombardia, con 13 mensilità. Detto in un'altra forma: **28000 euro lordi quanto sono netti?** 1.811,49 € al mese, con le ipotesi dichiarate qui sotto. Se la tua regione o le tue mensilità sono diverse, il numero cambia di poco: la tabella per regione e quella per mensilità, più sotto, danno il valore esatto per il tuo caso, e per qualsiasi altra RAL puoi usare il [calcolatore dello stipendio netto](/) con la tua regione e le tue mensilità.
 
 Le ipotesi degli esempi di questa pagina: dipendente del settore privato, contratto a tempo indeterminato, anno intero, nessun familiare a carico, regole in vigore nel 2026. Il bonus di 1.200 € (trattamento integrativo) è incluso perché spetta a questo livello di reddito; l'addizionale comunale è una stima dello 0,5%, perché l'aliquota vera dipende dal Comune; l'addizionale regionale è l'aliquota base della regione, come spiegato nella [metodologia](/metodologia/).
 
-## Quanto è il netto di 28.000 € di RAL?
+## Quanto si porta a casa con ral 28000 stipendio netto?
 
 A quanto corrisponde una RAL di 28000? Dipende da due cose: la regione di residenza e il numero di mensilità. Il valore di riferimento per una RAL 28.000 stipendio netto è 1.811,49 € al mese (Lombardia, 13 mensilità). 28.000 euro lordi quanto sono netti? 1.811,49 € al mese con 13 mensilità, 1.962,44 € con 12 e 1.682,09 € con 14 — il netto annuo non cambia. RAL di 28000 euro lordi quanto sono netti, in sintesi: 23.549,31 € l'anno, divisi per le mensilità del contratto. Con le ipotesi di questa pagina (Lombardia, 13 mensilità), il conto è questo:
 
@@ -74,11 +74,17 @@ Come leggere la tabella: l'addizionale regionale è calcolata con l'**aliquota b
 
 ## 12, 13 o 14 mensilità: cosa cambia per una RAL di 28.000 €
 
-Il numero di mensilità dipende dal contratto, e con una RAL di 28.000 € la differenza si sente: a 12 mensilità prendi **1.962,44 €** al mese, a 13 mensilità **1.811,49 €**, a 14 mensilità **1.682,09 €** — ma il netto annuo resta sempre **23.549,31 €**. RAL 28000 quanto netto con 14 mensilità? 1.682,09 € al mese; con 13 mensilità, 1.811,49 € al mese. In breve, 28000 RAL netto è 1.811,49 € al mese con 13 mensilità. Le due domande che contano di più sono quelle sui contratti più diffusi: **ral 28000 ccnl commercio netto** — il [CCNL Commercio](/ccnl-commercio/) prevede 14 mensilità, quindi 1.682,09 € al mese; il [CCNL Metalmeccanico](/ccnl-metalmeccanico/) prevede 13 mensilità, quindi 1.811,49 € al mese. Stessa RAL, stesso netto annuo, rate diverse. Per chi cerca il valore per una mensilità precisa: **ral 28000 stipendio netto 13 mensilità** è 1.811,49 € al mese, **ral 28000 stipendio netto 14 mensilità** è 1.682,09 € al mese. La tredicesima (e la quattordicesima) non sono un extra: sono dentro la RAL, come spiega la pagina sul [calcolo della RAL](/calcolo-ral/).
+Il numero di mensilità dipende dal contratto, e con una RAL di 28.000 € la differenza si sente: a 12 mensilità prendi **1.962,44 €** al mese, a 13 mensilità **1.811,49 €**, a 14 mensilità **1.682,09 €** — ma il netto annuo resta sempre **23.549,31 €**. RAL 28000 quanto netto con 14 mensilità? 1.682,09 € al mese; con 13 mensilità, 1.811,49 € al mese. In breve, 28000 RAL netto è 1.811,49 € al mese con 13 mensilità. Le due domande che contano di più sono quelle sui contratti più diffusi: **ral 28000 ccnl commercio netto** — il [CCNL Commercio](/ccnl-commercio/) prevede 14 mensilità, quindi 1.682,09 € al mese; il [CCNL Metalmeccanico](/ccnl-metalmeccanico/) prevede 13 mensilità, quindi 1.811,49 € al mese. Stessa RAL, stesso netto annuo, rate diverse. Per chi cerca il valore per una mensilità precisa: **con 13 mensilità** il netto è 1.811,49 € al mese, **con 14 mensilità** è 1.682,09 € al mese. La tredicesima (e la quattordicesima) non sono un extra: sono dentro la RAL, come spiega la pagina sul [calcolo della RAL](/calcolo-ral/).
 
 ## In sintesi
 
-RAL 28.000 € = 23.549,31 € netti l'anno; 1.962,44 € con 12, 1.811,49 € con 13, 1.682,09 € con 14 mensilità; per regione da 1.795,84 € (Molise) a 1.835,54 € (Bolzano/Trento). Usa il calcolatore per la tua regione e le tue mensilità, e confronta il dettaglio voce per voce con l'esempio di questa pagina.
+RAL 28.000 € = 23.549,31 € netti l'anno.
+
+Il mensile: 1.962,44 € con 12, 1.811,49 € con 13, 1.682,09 € con 14 mensilità; per regione da 1.795,84 € (Molise) a 1.835,54 € (Bolzano/Trento).
+
+Usa il calcolatore per la tua regione e le tue mensilità, e confronta il dettaglio voce per voce con l'esempio di questa pagina.
+
+Per chi cerca il valore in breve: il **ral 28k netto** è 1.811,49 € al mese con 13 mensilità; **stipendio lordo 28000 quanto netto**? 1.811,49 € al mese in Lombardia; e una **ral 28000 euro** da 28.000 € lordi vale 23.549,31 € netti l'anno.
 
 ## Importi vicini e guida alla RAL
 
@@ -97,5 +103,9 @@ Con una RAL di 28.000 €, in Lombardia, 13 mensilità e nessun familiare a cari
 ### La RAL di 28.000 € cambia con la regione?
 
 Sì, ma di poco: il netto mensile va da **1.795,84 €** (Molise) a **1.835,54 €** (Bolzano e Trento, dove le detrazioni provinciali azzerano l'addizionale a questo livello di reddito). In Lombardia è 1.811,49 €. La differenza tra la regione più alta e la più bassa è di 39,70 € al mese.
+
+### Quanto è il 28k ral netto al mese?
+
+Il **28k ral netto** è **1.811,49 € al mese** con 13 mensilità in Lombardia, cioè 23.549,31 € netti l'anno. Chi cerca **ral 28000 netto** trova lo stesso valore: 1.811,49 € al mese con 13 mensilità, 1.962,44 € con 12 e 1.682,09 € con 14. In altre regioni il mensile va da 1.795,84 € a 1.835,54 €.
 
 *Ultimo aggiornamento: novembre 2026. Le informazioni hanno carattere divulgativo e non sostituiscono la consulenza di un commercialista o di un consulente del lavoro. Fonti normative: TUIR (D.P.R. 917/1986), artt. 11, 12 e 13; Legge di Bilancio 2026 (L. 199/2025) per il secondo scaglione al 33%; L. 207/2024 per la disciplina strutturale del cuneo fiscale. Le aliquote regionali sono le aliquote base di gennaio 2026; come sono modellate è spiegato nella [metodologia](/metodologia/).*

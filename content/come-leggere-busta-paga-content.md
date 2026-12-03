@@ -1,23 +1,12 @@
-<!--
-  INSTRUCTIONS FOR CURSOR (not page content):
-  Page: /come-leggere-la-busta-paga/ (blog/guide, companion to /busta-paga/)
-  Title tag: Come Leggere la Busta Paga: Guida Passo Passo
-  Meta description: Come leggere la busta paga in 6 passi: testata, presenze, competenze, trattenute e TFR. Esempio numerico completo e checklist in 5 minuti.
-  H1: first heading below. The worked example uses the site's verified case
-  (RAL 30.000, 13 mensilita, Lombardia): monthly figures are the consistent
-  monthly view of the hand-verified annual totals (netto annuo 24.750,10,
-  media 1.903,85/mensilita). Internal links marked in text.
--->
+# Come leggere busta paga: la guida passo passo, con un esempio vero
 
-# Come leggere la busta paga: la guida passo passo, con un esempio vero
-
-La busta paga media contiene più di quaranta voci. Non serve capirle tutte: serve sapere **dove guardare** e **quali numeri devono tornare**. Questa guida spiega come leggere busta paga, passo passo, e come leggere buste paga di aziende diverse: le sezioni sono sempre le stesse quattro — testata, competenze, trattenute, riepiloghi — e i controlli che contano sono sempre questi. Questa guida ti porta dentro un esempio vero di busta paga, sezione per sezione, con un esempio numerico che puoi seguire con la tua busta alla mano, e alla fine trovi la checklist da cinque minuti da ripetere ogni mese.
+La busta paga media contiene più di quaranta voci. Non serve capirle tutte: serve sapere **dove guardare** e **quali numeri devono tornare**. Questa guida spiega, passo passo, come leggere la busta paga in aziende diverse: le sezioni sono sempre le stesse quattro — testata, competenze, trattenute, riepiloghi — e i controlli che contano sono sempre questi. Ti porta dentro un esempio vero di busta paga, sezione per sezione, con i numeri che puoi seguire con la tua busta alla mano, e alla fine trovi la checklist da cinque minuti da ripetere ogni mese.
 
 Un'avvertenza prima di iniziare: non esiste un formato unico. Il tuo cedolino può essere impaginato in modo diverso da quello di un collega di un'altra azienda, perché dipende dal software paghe. Ma le sezioni sono sempre le stesse quattro — testata, competenze, trattenute, riepiloghi — e i controlli che contano sono sempre questi.
 
 ## Passo 1 — La testata: trenta secondi che valgono più di tutto il resto
 
-In alto, prima di qualsiasi cifra, controlla i dati che identificano il tuo rapporto:
+Per capire come si legge busta paga, si parte dall'alto: prima di qualsiasi cifra, controlla i dati che identificano il tuo rapporto:
 
 - **Livello e CCNL applicato.** Sono la riga più importante del documento. Il livello determina la paga base e a cascata straordinari, tredicesima e TFR. Se hai cambiato ruolo o mansione e il livello è rimasto quello vecchio, ogni busta da quel momento è sbagliata. Verifica anche il **codice alfanumerico unico del CCNL** (archivio CNEL): deve corrispondere al contratto davvero applicato in azienda.
 - **Data di assunzione.** Da lei dipendono gli scatti di anzianità. Un anno sbagliato qui significa scatti persi per sempre, se nessuno se ne accorge.
@@ -41,7 +30,7 @@ La somma delle competenze è la **retribuzione lorda del mese**. Da qui in poi, 
 
 ## Passo 4 — I contributi INPS: la prima trattenuta
 
-La prima sottrazione è previdenziale: i contributi a carico del dipendente, di norma il **9,19%** del lordo (8,80% nel pubblico impiego, 5,84% per gli apprendisti). Il controllo è una divisione: trattenuta diviso lordo deve dare circa 0,0919. Se la percentuale è diversa, può esserci una ragione (fondi particolari, categorie speciali), ma vale la pena chiederla.
+La prima sottrazione è previdenziale: i contributi a carico del dipendente, di norma il **9,19%** del lordo (8,80% nel pubblico impiego, 5,84% per gli apprendisti). È la prima delle trattenute in busta paga, e il controllo è una divisione: trattenuta diviso lordo deve dare circa 0,0919. Se la percentuale è diversa, può esserci una ragione (fondi particolari, categorie speciali), ma vale la pena chiederla.
 
 Il risultato di questa sottrazione è l'**imponibile fiscale**, il numero su cui si calcolano tutte le imposte. Nota cosa **non** trovi qui: l'INAIL. L'assicurazione contro gli infortuni la paga solo l'azienda — se una guida ti dice di cercarla tra le tue trattenute, quella guida sbaglia.
 
@@ -65,7 +54,7 @@ L'ultima sezione è il cruscotto del tuo anno:
 
 ## L'esempio completo: un mese ordinario di una RAL da 30.000 €
 
-Mettiamo tutto insieme. Dipendente privato, RAL 30.000 €, 13 mensilità, Lombardia, nessun familiare a carico. La sua busta di un mese ordinario (con rata delle addizionali) si legge così:
+Mettiamo tutto insieme con una busta paga esempio: dipendente privato, RAL 30.000 €, 13 mensilità, Lombardia, nessun familiare a carico. La sua busta di un mese ordinario (con rata delle addizionali) si legge così:
 
 | Riga del cedolino | Importo |
 |---|---|
@@ -94,7 +83,7 @@ Sull'anno intero i conti tornano al centesimo: netto annuo **24.750,10 €**, ci
 
 Alcune anomalie non aspettano dicembre: **livello inferiore** a quello delle tue mansioni effettive, **straordinari non registrati**, **scatti mai partiti** nonostante l'anzianità, **detrazioni assenti** pur avendone diritto, **percentuale part-time errata**, **IBAN vecchio** dopo un cambio di conto. Segnalali per iscritto all'ufficio del personale o al consulente del lavoro: gli errori in busta si correggono, ma quelli vecchi di anni diventano molto più difficili da recuperare.
 
-## Domande frequenti
+## Domande frequenti su come leggere busta paga
 
 ### Quanto tempo ci vuole per imparare a leggere la busta paga?
 

@@ -1,14 +1,3 @@
-<!--
-  INSTRUCTIONS FOR CURSOR (not page content):
-  Page: /scaglioni-irpef/
-  Title tag: Scaglioni IRPEF 2026: Tabella, Aliquote e Calcolo
-  Meta description: Scaglioni IRPEF 2026: 23% fino a 28.000 €, 33% fino a 50.000 €, 43% oltre. Tabella completa, confronto con il 2025 ed esempi di calcolo verificati.
-  H1: first heading below. Place the mini-calculator CTA / link to the homepage calculator
-  after the first table. Internal links are marked in the text.
-  Every figure in this page has been hand-verified against the 2026 brackets
-  (Legge di Bilancio 2026: second bracket 35% -> 33%).
--->
-
 # Scaglioni IRPEF 2026: tabella, aliquote e come si calcolano
 
 Gli **scaglioni IRPEF 2026** sono tre: **23%** fino a 28.000 euro, **33%** tra 28.000 e 50.000 euro, **43%** oltre i 50.000 euro. La novità dell'anno è il secondo scaglione: la Legge di Bilancio 2026 lo ha ridotto dal 35% al 33%, con un risparmio che arriva fino a **440 euro l'anno** per i redditi dai 50.000 euro in su.
@@ -27,13 +16,13 @@ I due importi fissi — 6.440 e 13.700 euro — sono l'imposta cumulata ai confi
 
 ### Come si applicano gli scaglioni: l'esempio dei 40.000 euro
 
-Gli scaglioni funzionano "a fette": ogni aliquota colpisce **solo** la parte di reddito che cade nel suo scaglione, mai tutto il reddito. Con un imponibile di 40.000 euro:
+Gli scaglioni funzionano "a fette": ogni aliquota colpisce **solo** la parte di reddito che cade nel suo scaglione, mai tutto il reddito. Con un imponibile di 40.000 euro, calcola IRPEF così:
 
 1. Primi 28.000 € al 23% → **6.440 €**
 2. Restanti 12.000 € (da 28.000 a 40.000) al 33% → **3.960 €**
 3. IRPEF lorda totale → **10.400 €**
 
-Chi guadagna 40.000 euro non paga il 33% su tutto: paga il 23% sulla prima fetta e il 33% solo sull'eccedenza. La sua aliquota media reale è il 26%, non il 33%. Questo è il meccanismo della progressività, ed è il motivo per cui superare uno scaglione **non fa mai perdere soldi**: l'aliquota più alta si applica solo agli euro in più, mai a quelli già guadagnati.
+Chi guadagna 40.000 euro non paga il 33% su tutto: paga il 23% sulla prima fetta e il 33% solo sull'eccedenza. IRPEF quanto si paga su 40.000 euro? 10.400 euro di IRPEF lorda, con un'aliquota media reale del 26% — non il 33%. Questo è il meccanismo della progressività, ed è il motivo per cui superare uno scaglione **non fa mai perdere soldi**: l'aliquota più alta si applica solo agli euro in più, mai a quelli già guadagnati.
 
 ## Aliquota media e aliquota marginale: la differenza che conta
 
@@ -63,7 +52,7 @@ Nota la prima colonna: fino a 28.000 euro l'aliquota media coincide con quella m
 
 ## Scaglioni 2026 contro 2025: cosa cambia davvero
 
-Chi confronta gli scaglioni IRPEF 2025 con quelli del 2026 trova una sola variazione: il secondo scaglione, sceso dal 35% al 33%. Soglie e altre aliquote sono invariate. L'aliquota IRPEF 2025 del secondo scaglione era il 35%; nel 2026 è il 33%. La tabella delle aliquote IRPEF 2025 scaglioni era 23% / 35% / 43%; quella del 2026 è 23% / 33% / 43%. Per il calcolo IRPEF 2025, l'imposta cumulata a 50.000 € era 14.140 €; con gli scaglioni IRPEF 2026 è 13.700 €.
+Chi confronta gli scaglioni IRPEF 2025 con quelli del 2026 trova una sola variazione: il secondo scaglione, sceso dal 35% al 33%. Soglie e altre aliquote sono invariate. L'aliquota IRPEF 2025 del secondo scaglione era il 35%; nel 2026 è il 33%. La tabella delle aliquote IRPEF 2025 scaglioni era 23% / 35% / 43%; quella del 2026 è 23% / 33% / 43%. Per il calcolo IRPEF 2025, l'imposta cumulata a 50.000 € era 14.140 €; con gli scaglioni 2026 è 13.700 €.
 
 | Scaglione | Aliquota 2025 | Aliquota 2026 |
 |---|---|---|
@@ -138,7 +127,7 @@ Nel 2026 le aliquote sono 23% fino a 28.000 €, 33% fino a 50.000 € e 43% olt
 
 ## Domande frequenti sugli scaglioni IRPEF
 
-### Gli scaglioni IRPEF 2026 valgono anche per i pensionati?
+### Gli scaglioni valgono anche per i pensionati?
 
 Sì, gli scaglioni sono gli stessi per tutti i redditi IRPEF: dipendenti, pensionati e autonomi in regime ordinario. Cambiano le detrazioni: quelle da pensione hanno importi e formule diverse da quelle da lavoro dipendente. Sono esclusi i regimi sostitutivi, come il forfettario, che applica un'imposta piatta propria.
 

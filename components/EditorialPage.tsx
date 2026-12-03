@@ -41,135 +41,197 @@ function InlineText({ nodes }: { nodes: Inline[] }) {
   );
 }
 
+function plainText(nodes: Inline[]): string {
+  return nodes.map((node) => (node.type === "text" ? node.text : plainText(node.children))).join("");
+}
+
+function isAmountCell(nodes: Inline[]): boolean {
+  return plainText(nodes).includes("€");
+}
+
 function Table({ headers, rows }: { headers: Inline[][]; rows: Inline[][][] }) {
+  // A column is an amount column when any of its cells carries a € figure.
+  const amountCols = headers.map((_, col) => rows.some((row) => row[col] && isAmountCell(row[col])));
   return (
-    <div className="my-4 overflow-x-auto">
-      <table className="w-full border-collapse text-sm">
+    <div className="table-scroll my-4 overflow-x-auto">
+      <table className="w-full min-w-[560px] border-collapse text-sm">
         <thead>
           <tr>
             {headers.map((cell, index) => (
-              <th key={index} className="border-b border-[#D8E6DE] bg-[#F1F5F9] px-3 py-2 text-left font-bold text-[#16302A]">
+              <th
+                key={index}
+                className={`border-b border-[#D8E6DE] bg-[#E2EDE6] px-3 py-2 font-bold text-[#16302A] ${amountCols[index] ? "text-right tabular-nums" : "text-left"}`}
+              >
                 <InlineText nodes={cell} />
               </th>
             ))}
           </tr>
         </thead>
         <tbody>
-          {rows.map((row, rowIndex) => (
-            <tr key={rowIndex}>
-              {row.map((cell, cellIndex) => (
-                <td key={cellIndex} className="border-b border-[#D8E6DE] px-3 py-2 text-left text-[#334155]">
-                  <InlineText nodes={cell} />
-                </td>
-              ))}
-            </tr>
-          ))}
+          {rows.map((row, rowIndex) => {
+            const isLombardia = plainText(row[0] ?? []).trim() === "Lombardia";
+            return (
+              <tr key={rowIndex} className={isLombardia ? "bg-[#EAF7C8]" : rowIndex % 2 === 1 ? "bg-[#F8FBF9]" : undefined}>
+                {row.map((cell, cellIndex) => (
+                  <td
+                    key={cellIndex}
+                    className={`border-b border-[#D8E6DE] px-3 py-2 text-[#334155] ${amountCols[cellIndex] ? "text-right tabular-nums" : "text-left"} ${isLombardia && cellIndex === row.length - 1 ? "font-bold text-[#16302A]" : ""}`}
+                  >
+                    <InlineText nodes={cell} />
+                  </td>
+                ))}
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>
   );
 }
 
-function Blocks({ blocks }: { blocks: Block[] }) {
+function renderBlock(block: Block, index: number): ReactNode {
+  if (block.type === "p") {
+    return (
+      <p key={index} className="mb-3 text-base leading-relaxed text-[#334155]">
+        <InlineText nodes={block.children} />
+      </p>
+    );
+  }
+  if (block.type === "h2") {
+    return (
+      <h2
+        key={index}
+        id={block.id}
+        className="mt-9 scroll-mt-24 border-l-4 border-[#004C3F] pl-3.5 text-[1.35rem] font-semibold tracking-tight text-[#16302A]"
+      >
+        {block.text}
+      </h2>
+    );
+  }
+  if (block.type === "h3") {
+    return (
+      <h3
+        key={index}
+        className="mt-5 rounded-r-[10px] border-l-[3px] border-[#00695C] bg-[#F2FAF5] px-3 py-2 text-[1.05rem] font-semibold text-[#004C3F]"
+      >
+        {block.text}
+      </h3>
+    );
+  }
+  if (block.type === "ul") {
+    return (
+      <ul key={index} className="mb-3.5 list-disc pl-5 text-[#334155]">
+        {block.items.map((item, itemIndex) => (
+          <li key={itemIndex} className="mb-1.5">
+            <InlineText nodes={item} />
+          </li>
+        ))}
+      </ul>
+    );
+  }
+  if (block.type === "ol") {
+    return (
+      <ol key={index} className="mb-3.5 list-decimal pl-5 text-[#334155]">
+        {block.items.map((item, itemIndex) => (
+          <li key={itemIndex} className="mb-1.5">
+            <InlineText nodes={item} />
+          </li>
+        ))}
+      </ol>
+    );
+  }
+  if (block.type === "table") return <Table key={index} headers={block.headers} rows={block.rows} />;
+  if (block.type === "quote") {
+    return (
+      <aside key={index} className="my-4 rounded-2xl border border-[#BFE3CF] bg-[#E3F4EA] px-5 py-4">
+        <p className="text-base leading-relaxed text-[#16302A]">
+          <InlineText nodes={block.children} />
+        </p>
+      </aside>
+    );
+  }
+  if (block.type === "example") {
+    return (
+      <div key={index} className="my-6 rounded-[18px] border-[1.5px] border-[#BFE3CF] bg-gradient-to-b from-[#E3F4EA] to-white px-6 py-7">
+        <h2 id={block.id} className="scroll-mt-24 border-l-4 border-[#004C3F] pl-3.5 text-[1.35rem] font-semibold tracking-tight text-[#16302A]">
+          {block.title}
+        </h2>
+        <div className="mt-4">
+          <Blocks blocks={block.blocks} />
+        </div>
+      </div>
+    );
+  }
   return (
-    <>
-      {blocks.map((block, index) => {
-        if (block.type === "p") {
-          return (
-            <p key={index} className="mb-3 text-base leading-relaxed text-[#334155]">
-              <InlineText nodes={block.children} />
-            </p>
-          );
-        }
-        if (block.type === "h2") {
-          return (
-            <h2
-              key={index}
-              id={block.id}
-              className="mt-9 scroll-mt-24 border-l-4 border-[#004C3F] pl-3.5 text-[1.35rem] font-semibold tracking-tight text-[#16302A]"
-            >
-              {block.text}
-            </h2>
-          );
-        }
-        if (block.type === "h3") {
-          return (
-            <h3
-              key={index}
-              className="mt-5 rounded-r-[10px] border-l-[3px] border-[#00695C] bg-[#F2FAF5] px-3 py-2 text-[1.05rem] font-semibold text-[#004C3F]"
-            >
-              {block.text}
-            </h3>
-          );
-        }
-        if (block.type === "ul") {
-          return (
-            <ul key={index} className="mb-3.5 list-disc pl-5 text-[#334155]">
-              {block.items.map((item, itemIndex) => (
-                <li key={itemIndex} className="mb-1.5">
-                  <InlineText nodes={item} />
-                </li>
-              ))}
-            </ul>
-          );
-        }
-        if (block.type === "ol") {
-          return (
-            <ol key={index} className="mb-3.5 list-decimal pl-5 text-[#334155]">
-              {block.items.map((item, itemIndex) => (
-                <li key={itemIndex} className="mb-1.5">
-                  <InlineText nodes={item} />
-                </li>
-              ))}
-            </ol>
-          );
-        }
-        if (block.type === "table") return <Table key={index} headers={block.headers} rows={block.rows} />;
-        if (block.type === "quote") {
-          return (
-            <aside key={index} className="my-4 rounded-2xl border border-[#BFE3CF] bg-[#E3F4EA] px-5 py-4">
-              <p className="text-base leading-relaxed text-[#16302A]">
-                <InlineText nodes={block.children} />
-              </p>
-            </aside>
-          );
-        }
-        if (block.type === "example") {
-          return (
-            <div key={index} className="my-6 rounded-[18px] border-[1.5px] border-[#BFE3CF] bg-gradient-to-b from-[#E3F4EA] to-white px-6 py-7">
-              <h2 id={block.id} className="scroll-mt-24 border-l-4 border-[#004C3F] pl-3.5 text-[1.35rem] font-semibold tracking-tight text-[#16302A]">
-                {block.title}
-              </h2>
-              <div className="mt-4">
-                <Blocks blocks={block.blocks} />
-              </div>
+    <section key={index}>
+      <h2
+        id={block.id}
+        className="mt-9 scroll-mt-24 border-l-4 border-[#004C3F] pl-3.5 text-[1.35rem] font-semibold tracking-tight text-[#16302A]"
+      >
+        {block.title}
+      </h2>
+      <div className="guide-faq mt-4">
+        {block.items.map((item) => (
+          <details key={item.question} className="group mb-2.5 rounded-[14px] border-2 border-[#BFE3CF] bg-white px-5 py-4">
+            <summary className="cursor-pointer list-none font-extrabold text-[#16302A]">
+              <span className="flex items-center justify-between gap-4">
+                {item.question}
+                <span
+                  aria-hidden="true"
+                  className="grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-[#00695C] text-lg leading-none font-black text-[#00695C] group-open:hidden"
+                >
+                  +
+                </span>
+                <span
+                  aria-hidden="true"
+                  className="hidden h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-[#00695C] text-lg leading-none font-black text-[#00695C] group-open:grid"
+                >
+                  −
+                </span>
+              </span>
+            </summary>
+            <div className="mt-2.5">
+              <Blocks blocks={item.blocks} />
             </div>
-          );
-        }
-        return (
-          <section key={index}>
-            <h2
-              id={block.id}
-              className="mt-9 scroll-mt-24 border-l-4 border-[#004C3F] pl-3.5 text-[1.35rem] font-semibold tracking-tight text-[#16302A]"
-            >
-              {block.title}
-            </h2>
-            <div className="guide-faq mt-4">
-              {block.items.map((item) => (
-                <details key={item.question} className="mb-2.5 rounded-[14px] border border-[#D8E6DE] bg-white px-4 py-3.5">
-                  <summary className="cursor-pointer font-extrabold text-[#16302A]">{item.question}</summary>
-                  <div className="mt-2.5">
-                    <Blocks blocks={item.blocks} />
-                  </div>
-                </details>
-              ))}
-            </div>
-            <Blocks blocks={block.after} />
-          </section>
-        );
-      })}
-    </>
+          </details>
+        ))}
+      </div>
+      <Blocks blocks={block.after} />
+    </section>
   );
+}
+
+function Blocks({ blocks }: { blocks: Block[] }) {
+  const out: ReactNode[] = [];
+  let index = 0;
+  while (index < blocks.length) {
+    const block = blocks[index];
+    // "In sintesi" renders as a real summary box: pale-lime background,
+    // dark-green left border, heading + its following content inside.
+    // Content text is untouched — only the wrapper changes.
+    if (block.type === "h2" && /^in sintesi$/i.test(block.text.trim())) {
+      const inner: Block[] = [];
+      index += 1;
+      while (index < blocks.length && blocks[index].type !== "h2" && blocks[index].type !== "example" && blocks[index].type !== "faq") {
+        inner.push(blocks[index]);
+        index += 1;
+      }
+      out.push(
+        <section key={`sintesi-${block.id}`} className="my-6 rounded-r-2xl border-l-4 border-[#004C3F] bg-[#EFF9C9] px-5 py-5 sm:px-6">
+          <h2 id={block.id} className="scroll-mt-24 text-[1.35rem] font-semibold tracking-tight text-[#16302A]">
+            {block.text}
+          </h2>
+          <div className="mt-3">
+            <Blocks blocks={inner} />
+          </div>
+        </section>,
+      );
+      continue;
+    }
+    out.push(renderBlock(block, index));
+    index += 1;
+  }
+  return <>{out}</>;
 }
 
 export function EditorialPage({
@@ -181,7 +243,7 @@ export function EditorialPage({
 }: {
   doc: EditorialDoc;
   subline: string;
-  stats: { value: string; label: string; tone: "dark" | "lime" }[];
+  stats: { value: string; label: string; tone: "dark" | "lime"; kicker?: string }[];
   chips?: string[];
   callout: string;
 }) {
@@ -193,18 +255,16 @@ export function EditorialPage({
       <style>{`
         .guide-faq summary { list-style: none; }
         .guide-faq summary::-webkit-details-marker { display: none; }
-        .guide-faq summary::after { content: " +"; color: #00695C; font-weight: 900; }
-        .guide-faq details[open] summary::after { content: " −"; }
       `}</style>
       <div className="mx-auto w-full max-w-6xl px-4 py-6 sm:px-6">
-        <section className="rounded-[28px] bg-gradient-to-br from-[#004C3F] to-[#0A6B52] px-6 py-8 text-white sm:px-9">
+        <section className="rounded-[28px] bg-gradient-to-br from-[#004C3F] to-[#0A6B52] px-6 pt-8 pb-10 text-white sm:px-9">
           <p className="mb-3 text-sm text-[#9FD8C2]">
             <Link href="/" className="text-[#CDE8DC] hover:underline">
               Homepage
             </Link>
             {` / ${doc.title}`}
           </p>
-          <h1 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-[2.1rem] sm:leading-tight">{doc.title}</h1>
+          <h1 className="max-w-3xl text-3xl font-semibold tracking-tight text-balance sm:text-[2.1rem] sm:leading-tight">{doc.title}</h1>
           <p className="mt-3 max-w-3xl text-base text-[#CDE8DC]">{subline}</p>
         </section>
 
@@ -214,7 +274,12 @@ export function EditorialPage({
               key={stat.value}
               className={stat.tone === "lime" ? "rounded-2xl bg-[#C6F24E] p-5 text-[#16302A]" : "rounded-2xl bg-[#004C3F] p-5 text-white"}
             >
-              <p className="text-2xl font-semibold">{stat.value}</p>
+              {stat.kicker ? (
+                <p className={stat.tone === "lime" ? "text-[0.65rem] font-bold tracking-[0.12em] text-[#004C3F] uppercase" : "text-[0.65rem] font-bold tracking-[0.12em] text-[#9FD8C2] uppercase"}>
+                  {stat.kicker}
+                </p>
+              ) : null}
+              <p className={stat.tone === "lime" ? "mt-1 text-[1.75rem] leading-tight font-semibold" : "mt-1 text-2xl font-semibold"}>{stat.value}</p>
               <p className={stat.tone === "lime" ? "mt-2 text-sm" : "mt-2 text-sm text-[#CDE8DC]"}>{stat.label}</p>
             </article>
           ))}
@@ -254,7 +319,7 @@ export function EditorialPage({
       {faqId ? (
         <a
           href={`#${faqId}`}
-          className="mx-4 mt-6 mb-6 block max-w-[16rem] rounded-2xl border border-[#D8E6DE] bg-white px-4 py-3 text-sm text-[#16302A] shadow-[0_12px_30px_rgba(0,0,0,0.15)] lg:fixed lg:right-5 lg:bottom-5 lg:z-50 lg:m-0"
+          className="help-pill-lift mx-4 mt-6 mb-6 block max-w-[16rem] rounded-2xl border border-[#D8E6DE] bg-white px-4 py-3 text-sm text-[#16302A] shadow-[0_12px_30px_rgba(0,0,0,0.15)] lg:fixed lg:right-5 lg:bottom-5 lg:z-50 lg:m-0"
         >
           <span className="font-semibold text-[#004C3F]">Ciao!</span> Hai domande sullo stipendio netto? La guida ti spiega tutto →
         </a>

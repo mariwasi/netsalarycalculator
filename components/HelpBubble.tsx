@@ -84,7 +84,7 @@ export function HelpBubble() {
       ref={ref}
       href="/come-si-calcola-stipendio-netto"
       aria-label="Ciao! Hai domande sullo stipendio netto? La guida ti spiega tutto"
-      className="mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full border-[3px] border-white bg-[#C6F24E] text-[26px] text-forest shadow-[0_10px_24px_rgba(0,0,0,0.2)] lg:fixed lg:right-4 lg:bottom-4 lg:z-50 lg:m-0 lg:h-[62px] lg:w-[62px]"
+      className="help-pill-lift mx-auto mb-6 grid h-12 w-12 place-items-center rounded-full border-[3px] border-white bg-[#C6F24E] text-[26px] text-forest shadow-[0_10px_24px_rgba(0,0,0,0.2)] lg:fixed lg:right-4 lg:bottom-4 lg:z-50 lg:m-0 lg:h-[62px] lg:w-[62px]"
     >
       <span aria-hidden="true">✦</span>
     </Link>

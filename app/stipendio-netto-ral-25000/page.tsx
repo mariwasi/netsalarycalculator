@@ -9,7 +9,7 @@ import { OG_IMAGES, SITE_URL } from "@/lib/seo";
 
 const title = "RAL 25000 Stipendio Netto: Quanto è il Netto al Mese (2026)";
 const description =
-  "RAL 25.000 €: lo stipendio netto è 1.667,93 € al mese (21.683,09 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità, esempio completo.";
+  "RAL 25.000 €: lo stipendio netto è 1.667,93 € al mese (21.683,09 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità.";
 const canonical = `${SITE_URL}/stipendio-netto-ral-25000`;
 const doc = parseEditorial(readFileSync(path.join(process.cwd(), "content", "stipendio-netto-ral-25000-content.md"), "utf8"));
 
@@ -31,11 +31,11 @@ export default function StipendioNettoRal25000Page() {
           doc={doc}
           subline="Con una RAL di 25.000 € lo stipendio netto è 1.667,93 € al mese (21.683,09 € l'anno) in Lombardia, con 13 mensilità. Per regione e mensilità diverse, trovi i valori nella tabella."
           stats={[
-            { value: "1.667,93 €", label: "Netto mensile, RAL 25.000 € · Lombardia, 13 mensilità", tone: "lime" },
-            { value: "21.683,09 €", label: "Netto annuo, stesso caso", tone: "dark" },
-            { value: "1.653,96–1.689,41 €", label: "Netto mensile per regione, RAL 25.000 €", tone: "dark" },
+            { value: "1.667,93 €", kicker: "MENSILE", label: "Netto mensile · Lombardia, 13 mensilità", tone: "lime" },
+            { value: "21.683,09 €", kicker: "ANNUO", label: "Netto annuo, stesso caso", tone: "dark" },
+            { value: "1.653,96–1.689,41 €", kicker: "PER REGIONE", label: "Netto mensile per regione, RAL 25.000 €", tone: "dark" },
           ]}
-          chips={["ral 25000 stipendio netto", "25000 euro lordi quanto sono netti", "mensilità", "addizionale regionale", "busta paga"]}
+          chips={["RAL 25.000 €", "25000 euro lordi quanto sono netti", "mensilità", "addizionale regionale", "busta paga"]}
           callout="Ipotesi: dipendente privato, tempo indeterminato, anno intero, nessun familiare a carico, regole 2026. Il bonus di 1.200 € è incluso dove spetta; l'addizionale comunale è una stima dello 0,5%; l'addizionale regionale è l'aliquota base della regione."
         />
       </main>

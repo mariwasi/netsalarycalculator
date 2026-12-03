@@ -1,11 +1,6 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /calcolo-irpef/
-> Title tag: Calcolo IRPEF 2026: Formula, Aliquote ed Esempi
-> Meta description: Scopri come calcolare l'IRPEF nel 2026: reddito imponibile, scaglioni, detrazioni e addizionali, con formula ed esempi pratici.
-
 # Calcolo IRPEF: come si calcola, la guida completa 2026 con esempi veri
 
-L'IRPEF è l'imposta che pesa di più sulla busta paga, ed è anche quella che viene spiegata peggio. La frase che si sente più spesso — “pago il 33%” oppure “pago il 43%” — è quasi sempre sbagliata: nel 2026 gli scaglioni sono 23% fino a 28.000 €, 33% fino a 50.000 € e 43% oltre, ma l'aliquota dello scaglione in cui cade il tuo ultimo euro non è quella che paghi su tutto il reddito. Prima ancora che gli scaglioni entrino in gioco ci sono i contributi INPS che abbassano la base, e dopo ci sono le detrazioni che abbassano l'imposta. In questa pagina rifacciamo il calcolo dall'inizio alla fine, con le regole in vigore nel 2026 e due esempi svolti fino all'ultimo centesimo, e la sequenza completa per un lavoratore dipendente è questa:
+L'IRPEF è l'imposta che pesa di più sulla busta paga, ed è anche quella che viene spiegata peggio — e il calcolo IRPEF è il punto in cui quasi tutti sbagliano. La frase che si sente più spesso — “pago il 33%” oppure “pago il 43%” — è quasi sempre sbagliata: nel 2026 gli scaglioni sono 23% fino a 28.000 €, 33% fino a 50.000 € e 43% oltre, ma l'aliquota dello scaglione in cui cade il tuo ultimo euro non è quella che paghi su tutto il reddito. Prima ancora che gli scaglioni entrino in gioco ci sono i contributi INPS che abbassano la base, e dopo ci sono le detrazioni che abbassano l'imposta. In questa pagina rifacciamo il calcolo dall'inizio alla fine, con le regole in vigore nel 2026 e due esempi svolti fino all'ultimo centesimo, e la sequenza completa per un lavoratore dipendente è questa:
 
 1. Dalla RAL sottrai i contributi INPS: ottieni il **reddito imponibile**.
 2. Sull'imponibile applichi gli **scaglioni IRPEF**: ottieni l'**IRPEF lorda**.
@@ -34,7 +29,7 @@ reale.
 ## Passaggio 1: dalla RAL al reddito imponibile
 
 Il primo errore da evitare è applicare gli scaglioni alla RAL. Gli scaglioni
-guardano al **reddito imponibile**, che per un dipendente del settore privato
+guardano all'**imponibile IRPEF**, che per un dipendente del settore privato
 è la RAL meno i contributi INPS a suo carico, pari al **9,19%** della
 retribuzione (5,84% per gli apprendisti). È una deduzione, non una detrazione:
 riduce la base su cui si calcola l'imposta, prima ancora che si parli di
@@ -184,8 +179,7 @@ acconto del 30% in 9 rate e il saldo l'anno dopo ancora.
 
 ## Esempio 1: RAL 30.000 €, Lombardia, 13 mensilità, nessun familiare a carico
 
-Il caso più comune, svolto per intero. Tempo indeterminato, nessun familiare
-a carico, residenza in Lombardia:
+Il caso più comune, svolto per intero: un calcolo IRPEF esempio con RAL 30.000 €, Lombardia, 13 mensilità, nessun familiare a carico e tempo indeterminato.
 
 | Passaggio | Calcolo | Importo |
 |---|---|---|
@@ -280,7 +274,7 @@ straordinario. L'**aliquota media** è il rapporto tra l'imposta totale e il
 reddito: è quella che paghi davvero. Nell'esempio 2 la marginale è il 33%,
 ma l'IRPEF lorda media è 10.685,29 / 40.864,50 = 26,1%, e l'IRPEF netta media
 è 9.892,16 / 40.864,50 = 24,2%. Chi valuta un aumento deve usare la
-marginale; chi si chiede "quanto pago in tutto" deve usare la media. Usare
+marginale; chi si chiede "IRPEF quanto si paga in tutto" deve usare la media. Usare
 l'una per l'altra è l'errore retorico più comune in materia di stipendi, e
 vale in entrambe le direzioni.
 
@@ -317,7 +311,7 @@ nella [metodologia](/metodologia/). E se vuoi controllare che la busta paga
 applichi davvero questi numeri, la procedura passo passo è nella guida
 [come leggere la busta paga](/come-leggere-la-busta-paga/).
 
-## Domande frequenti sul calcolo dell'IRPEF
+## Domande frequenti sul calcolo IRPEF
 
 ### L'IRPEF si calcola sul lordo o sul netto?
 

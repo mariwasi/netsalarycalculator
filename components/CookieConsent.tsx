@@ -31,6 +31,16 @@ export default function CookieConsent() {
     }
   }, []);
 
+  // Tell the page when the banner is up so floating pills (help bubble,
+  // editorial "Ciao!" card) can lift above it instead of hiding behind it.
+  useEffect(() => {
+    if (visible) {
+      document.documentElement.dataset.cookieBanner = "visible";
+    } else {
+      delete document.documentElement.dataset.cookieBanner;
+    }
+  }, [visible]);
+
   function choose(granted: boolean) {
     try {
       window.localStorage.setItem(
@@ -53,7 +63,7 @@ export default function CookieConsent() {
     <div
       role="region"
       aria-label="Informativa sui cookie"
-      className="fixed inset-x-0 bottom-0 z-50 border-t-2 border-lime bg-forest text-white shadow-[0_-4px_24px_rgba(0,0,0,0.25)]"
+      className="fixed inset-x-0 bottom-0 z-[60] border-t-2 border-lime bg-forest text-white shadow-[0_-4px_24px_rgba(0,0,0,0.25)]"
     >
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-6">
         <p className="text-sm leading-relaxed">

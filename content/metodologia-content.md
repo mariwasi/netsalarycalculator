@@ -1,8 +1,3 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /metodologia/
-> Title tag: Metodologia del Calcolo Stipendio Netto 2026
-> Meta description: Scopri come funziona il nostro calcolatore dello stipendio netto: formule, ipotesi fiscali, fonti ufficiali, limiti del calcolo e aggiornamenti.
-
 # Metodologia e chi siamo: come calcoliamo lo stipendio netto
 
 Se ti affidi a un calcolatore per una decisione — accettare un'offerta,

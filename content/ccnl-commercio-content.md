@@ -3,7 +3,7 @@
 > Title tag: CCNL Commercio 2026: Livelli, Stipendio e 14 Mensilità
 > Meta description: Scopri i livelli del CCNL Commercio, il codice CNEL H011, le 14 mensilità, i minimi retributivi e come stimare lo stipendio netto.
 
-# CCNL Commercio: come funzionano i livelli e quanto cambia lo stipendio netto — hub
+# CCNL Commercio: come funzionano i livelli e quanto cambia lo stipendio netto
 
 Il CCNL Commercio — Terziario, Distribuzione e Servizi, codice CNEL H011 — prevede 14 mensilità e 7 livelli. Il livello decide il minimo retributivo e gran parte delle voci in busta paga, e da esso dipende anche lo stipendio netto. Questa pagina spiega come è costruito il sistema dei livelli e come il livello si traduce in netto. Per esempio, un aumento lordo di 5.000 € diventa circa 3.820 € netti.
 
@@ -48,11 +48,11 @@ Il livello non è un'etichetta decorativa: è la riga da cui dipende quasi tutto
 
 ## Dal livello allo stipendio netto: che cosa cambia davvero
 
-Ecco il punto che interessa a chi legge questo sito. Il livello **non cambia le regole fiscali**: INPS, scaglioni IRPEF, detrazioni e addizionali sono identici per un 7° livello e per un Quadro. Quello che cambia è il punto di partenza — la retribuzione lorda annua (RAL) — perché ogni livello ha un suo minimo, e sopra il minimo si sommano scatti, superminimo, indennità e straordinari. Il netto del 4° livello commercio e del 3° livello commercio si calcola dal minimo con 14 mensilità: il netto dipende da ore, scatti e superminimo, ma il metodo è lo stesso per tutti, ed è spiegato passo passo nella [guida completa al calcolo dello stipendio netto](/come-si-calcola-stipendio-netto/). Per il netto del 4° livello commercio a 40 ore settimanali il punto di partenza è il minimo del 4° livello con 14 mensilità; per il 5° livello commercio a 40 ore si calcola allo stesso modo, dal minimo del 5° livello. Questa pagina hub non pubblica una tabella di minimi: i minimi per livello vanno verificati sul testo del CCNL.
+Ecco il punto che interessa a chi legge questo sito. Il livello **non cambia le regole fiscali**: INPS, scaglioni IRPEF, detrazioni e addizionali sono identici per un 7° livello e per un Quadro. Quello che cambia è il punto di partenza — la retribuzione lorda annua (RAL) — perché ogni livello ha un suo minimo, e sopra il minimo si sommano scatti, superminimo, indennità e straordinari. Il netto del 4° livello commercio e del 3° livello commercio si calcola dal minimo con 14 mensilità: il netto dipende da ore, scatti e superminimo, ma il metodo è lo stesso per tutti, ed è spiegato passo passo nella [guida completa al calcolo dello stipendio netto](/come-si-calcola-stipendio-netto/). Per il netto del 4° livello commercio a 40 ore settimanali il punto di partenza è il minimo del 4° livello con 14 mensilità; per il 5° livello commercio a 40 ore si calcola allo stesso modo, dal minimo del 5° livello. Questa pagina non pubblica una tabella di minimi: i minimi per livello vanno verificati sul testo del CCNL.
 
 Due caratteristiche del Commercio, però, cambiano la forma dello stipendio in modo concreto.
 
-**Le 14 mensilità.** Il CCNL Commercio prevede tredicesima e quattordicesima: la prima di norma a dicembre, la seconda tra giugno e luglio. Questo non cambia il netto annuale, ma cambia il netto mensile che vedi ogni mese: la stessa cifra annua viene divisa in 14 rate invece che in 13 o 12, quindi ogni busta ordinaria è più leggera, e due volte l'anno arriva una mensilità aggiuntiva. Chi confronta il proprio stipendio mensile con quello di un amico metalmeccanico (13 mensilità) sta confrontando mele e pere: il confronto onesto si fa sul netto annuo.
+**Le 14 mensilità.** Il contratto prevede tredicesima e quattordicesima: la prima di norma a dicembre, la seconda tra giugno e luglio. Questo non cambia il netto annuale, ma cambia il netto mensile che vedi ogni mese: la stessa cifra annua viene divisa in 14 rate invece che in 13 o 12, quindi ogni busta ordinaria è più leggera, e due volte l'anno arriva una mensilità aggiuntiva. Chi confronta il proprio stipendio mensile con quello di un amico metalmeccanico (13 mensilità) sta confrontando mele e pere: il confronto onesto si fa sul netto annuo.
 
 **La tassazione delle mensilità aggiuntive.** Sulle mensilità aggiuntive il calcolo mensile dell'IRPEF non applica le detrazioni nel modo ordinario, e il bonus trattamento integrativo è calcolato sull'anno, non sulla singola mensilità: per questo tredicesima e quattordicesima risultano spesso più "magre" del previsto. Il conguaglio di fine anno rimette i conti in pari, ma è bene saperlo prima di contare su una quattordicesima piena per le vacanze.
 
@@ -88,7 +88,7 @@ Se qualcosa non torna, la segnalazione va fatta per iscritto all'ufficio del per
 
 ## Attenzione alle tabelle che trovi online
 
-Un'avvertenza onesta, che riguarda anche noi. Se cerchi "stipendio netto livello commercio" trovi tabelle che per lo stesso livello danno cifre diverse anche di centinaia di euro al mese. Non è (solo) incompetenza: spesso le pagine non dicono **a quale contratto** si riferiscono, mescolano il contratto Confcommercio con altri contratti del terziario, o riportano tabelle di anni precedenti come se fossero attuali — e il rinnovo 2024 prevede aumenti a tranches, con le ultime due a novembre 2026 e febbraio 2027, quindi una tabella senza data è inaffidabile per definizione. CCNL Commercio aumenti 2026: le ultime due tranches del rinnovo 2024 cadono a novembre 2026 e febbraio 2027. Per questo questa pagina hub non pubblica una tabella di minimi: i minimi verificati, con data e contratto di riferimento, apparterranno alle pagine di livello, dove ogni cifra potrà essere controllata una per una. Nel frattempo, la fonte più affidabile per il tuo stipendio resta la tua busta paga — e il tuo contratto, codice CNEL alla mano.
+Un'avvertenza onesta, che riguarda anche noi. Se cerchi "stipendio netto livello commercio" trovi tabelle che per lo stesso livello danno cifre diverse anche di centinaia di euro al mese. Non è (solo) incompetenza: spesso le pagine non dicono **a quale contratto** si riferiscono, mescolano il contratto Confcommercio con altri contratti del terziario, o riportano tabelle di anni precedenti come se fossero attuali — e il rinnovo 2024 prevede aumenti a tranches, con le ultime due a novembre 2026 e febbraio 2027, quindi una tabella senza data è inaffidabile per definizione. Gli aumenti 2026: le ultime due tranches del rinnovo 2024 cadono a novembre 2026 e febbraio 2027. Per questo questa pagina non pubblica una tabella di minimi: i minimi verificati, con data e contratto di riferimento, apparterranno alle pagine di livello, dove ogni cifra potrà essere controllata una per una. Nel frattempo, la fonte più affidabile per il tuo stipendio resta la tua busta paga — e il tuo contratto, codice CNEL alla mano.
 
 ## In sintesi
 
@@ -99,7 +99,7 @@ Il CCNL Commercio (codice CNEL H011) prevede 14 mensilità e 7 livelli; il livel
 ### Il 1° livello è il più basso o il più alto?
 Il più alto, tra i sette livelli: nel CCNL Commercio la scala va dal 7° (mansioni di base) al 1° (responsabili di area e funzione), e sopra il 1° c'è il Quadro. Un passaggio dal 5° al 4° è una promozione.
 
-### Quante mensilità prevede il CCNL Commercio?
+### Quante mensilità prevede il contratto?
 Quattordici: dodici mensilità ordinarie più tredicesima (di norma a dicembre) e quattordicesima (di norma tra giugno e luglio). Il netto annuo è quello che conta: il mensile ordinario risulta più basso proprio perché l'anno è diviso in 14 rate.
 
 ### Il passaggio di livello aumenta subito lo stipendio?
@@ -115,9 +115,9 @@ Il meccanismo — livelli, mensilità, scatti, superminimo — è simile, ma min
 No: a parità di RAL, regione, mensilità e situazione familiare, il calcolo fiscale è identico a ogni livello. Il livello conta perché determina la RAL di partenza — minimo, scatti, superminimo e indennità — e quindi il reddito su cui si applicano le stesse regole per tutti.
 
 ### Come si confronta il Commercio con il Metalmeccanico?
-Il confronto onesto si fa sul netto annuo e a parità di responsabilità, non livello per livello: le scale dei due contratti non sono sovrapponibili, il Metalmeccanico ha 13 mensilità contro le 14 del Commercio e un welfare contrattuale diverso. La pagina hub del [CCNL Metalmeccanico](/ccnl-metalmeccanico/) spiega il sistema dell'altro contratto.
+Il confronto onesto si fa sul netto annuo e a parità di responsabilità, non livello per livello: le scale dei due contratti non sono sovrapponibili, il Metalmeccanico ha 13 mensilità contro le 14 del Commercio e un welfare contrattuale diverso. La pagina del [CCNL Metalmeccanico](/ccnl-metalmeccanico/) spiega il sistema dell'altro contratto.
 
 ### Quanto preavviso devo dare se mi dimetto?
 Dipende dal contratto e dall'anzianità: i giorni si contano in giorni di calendario e il calcolo segue le tabelle del CCNL. La pagina sul [preavviso per dimissioni](/preavviso-dimissioni/) spiega come si contano i giorni, come si calcola la data di uscita e quanto costa saltare il preavviso.
 
-*Ultimo aggiornamento: novembre 2026. Le informazioni hanno carattere divulgativo e non sostituiscono la consulenza di un professionista. Gli esempi numerici sono illustrativi e usano le regole fiscali 2026 verificate del sito; i minimi retributivi contrattuali non sono riportati in questa pagina hub e vanno verificati sul proprio contratto e sulla propria busta paga.*
+*Ultimo aggiornamento: novembre 2026. Le informazioni hanno carattere divulgativo e non sostituiscono la consulenza di un professionista. Gli esempi numerici sono illustrativi e usano le regole fiscali 2026 verificate del sito; i minimi retributivi contrattuali non sono riportati in questa pagina e vanno verificati sul proprio contratto e sulla propria busta paga.*

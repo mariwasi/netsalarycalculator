@@ -9,7 +9,7 @@ import { OG_IMAGES, SITE_URL } from "@/lib/seo";
 
 const title = "Preavviso Dimissioni 2026: Giorni, Calcolo e Regole";
 const description =
-  "Scopri quanti giorni di preavviso devi dare per dimetterti, come calcolare la data di uscita, cosa succede se non lo rispetti e come fare le dimissioni online.";
+  "Scopri quanti giorni di preavviso devi dare per dimetterti, come calcolare la data di uscita e cosa succede se non lo rispetti.";
 const canonical = `${SITE_URL}/preavviso-dimissioni`;
 const doc = parseEditorial(readFileSync(path.join(process.cwd(), "content", "preavviso-dimissioni-content.md"), "utf8"));
 

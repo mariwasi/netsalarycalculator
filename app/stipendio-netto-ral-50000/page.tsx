@@ -9,7 +9,7 @@ import { OG_IMAGES, SITE_URL } from "@/lib/seo";
 
 const title = "RAL 50000 Stipendio Netto: Quanto è il Netto al Mese (2026)";
 const description =
-  "RAL 50.000 €: lo stipendio netto è 2.548,14 € al mese (33.125,85 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità, esempio completo.";
+  "RAL 50.000 €: lo stipendio netto è 2.548,14 € al mese (33.125,85 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità.";
 const canonical = `${SITE_URL}/stipendio-netto-ral-50000`;
 const doc = parseEditorial(readFileSync(path.join(process.cwd(), "content", "stipendio-netto-ral-50000-content.md"), "utf8"));
 
@@ -31,11 +31,11 @@ export default function StipendioNettoRal50000Page() {
           doc={doc}
           subline="Con una RAL di 50.000 € lo stipendio netto è 2.548,14 € al mese (33.125,85 € l'anno) in Lombardia, con 13 mensilità. Per regione e mensilità diverse, trovi i valori nella tabella."
           stats={[
-            { value: "2.548,14 €", label: "Netto mensile, RAL 50.000 € · Lombardia, 13 mensilità", tone: "lime" },
-            { value: "33.125,85 €", label: "Netto annuo, stesso caso", tone: "dark" },
-            { value: "2.493,26–2.581,26 €", label: "Netto mensile per regione, RAL 50.000 €", tone: "dark" },
+            { value: "2.548,14 €", kicker: "MENSILE", label: "Netto mensile · Lombardia, 13 mensilità", tone: "lime" },
+            { value: "33.125,85 €", kicker: "ANNUO", label: "Netto annuo, stesso caso", tone: "dark" },
+            { value: "2.493,26–2.581,26 €", kicker: "PER REGIONE", label: "Netto mensile per regione, RAL 50.000 €", tone: "dark" },
           ]}
-          chips={["ral 50000 stipendio netto", "50000 euro lordi quanto sono netti", "mensilità", "addizionale regionale", "busta paga"]}
+          chips={["RAL 50.000 €", "50000 euro lordi quanto sono netti", "mensilità", "addizionale regionale", "busta paga"]}
           callout="Ipotesi: dipendente privato, tempo indeterminato, anno intero, nessun familiare a carico, regole 2026. Il bonus di 1.200 € non spetta a questo livello di reddito; l'addizionale comunale è una stima dello 0,5%; l'addizionale regionale è l'aliquota base della regione."
         />
       </main>
