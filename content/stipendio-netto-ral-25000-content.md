@@ -1,8 +1,3 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /stipendio-netto-ral-25000/
-> Title tag: RAL 25000 Stipendio Netto: Quanto è il Netto al Mese (2026)
-> Meta description: RAL 25.000 €: lo stipendio netto è 1.667,93 € al mese (21.683,09 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità, esempio completo.
-
 # RAL 25000 stipendio netto: quanto è il netto al mese?
 
 **Ral 25000 stipendio netto: 1.667,93 € al mese** (21.683,09 € l'anno) in Lombardia, con 13 mensilità. Detto in un'altra forma: **25000 euro lordi quanto sono netti?** 1.667,93 € al mese, con le ipotesi dichiarate qui sotto. Se la tua regione o le tue mensilità sono diverse, il numero cambia di poco: la tabella per regione e quella per mensilità, più sotto, danno il valore esatto per il tuo caso, e per qualsiasi altra RAL puoi usare il [calcolatore dello stipendio netto](/) con la tua regione e le tue mensilità.
@@ -99,6 +94,10 @@ Con una RAL di 25.000 €, in Lombardia, 13 mensilità e nessun familiare a cari
 ### Con 14 mensilità quanto è il netto di 25.000 € di RAL?
 
 **1.548,79 € al mese**, con un netto annuo di 21.683,09 €. È il caso del CCNL Commercio, che prevede 14 mensilità; il CCNL Metalmeccanico, con 13 mensilità, dà 1.667,93 € al mese. Stessa RAL, stesso netto annuo, rate diverse.
+
+### Quanto è il ral 25000 stipendio netto con 14 mensilità?
+
+Con 14 mensilità è **1.548,79 € al mese** (21.683,09 € l'anno).
 
 ### La RAL di 25.000 € cambia con la regione?
 

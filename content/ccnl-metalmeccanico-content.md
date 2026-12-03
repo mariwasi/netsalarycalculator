@@ -1,13 +1,8 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /ccnl-metalmeccanico/
-> Title tag: CCNL Metalmeccanico 2026: Livelli e Stipendio Netto
-> Meta description: Scopri i livelli del CCNL Metalmeccanico industria, i minimi retributivi, gli scatti di anzianità e come stimare lo stipendio netto.
-
 # CCNL Metalmeccanico: livelli, mansioni e stipendio netto
 
 Se lavori in un'azienda metalmeccanica, il CCNL Metalmeccanico decide quasi tutto quello che conta nella tua busta paga, attraverso una sigla: il tuo livello — non è un voto, e non è un'etichetta decorativa. Sono nove livelli (D1–A1), con minimi di giugno 2026 da 1.784,94 € (D1) a 2.907,01 € (A1). È la riga che decide la tua paga base, e da quella riga discendono straordinari, tredicesima, TFR e persino la durata del [preavviso](/preavviso-dimissioni/) se un giorno ti dimetti. Questa pagina è la mappa della scala: come è fatta, che lavoro corrisponde a ciascun gradino, e perché lo stipendio netto cambia quando il livello cambia — e perché, a parità di livello, due colleghi possono portare a casa cifre diverse.
 
-Questa è una pagina guida: spiega il sistema dei livelli e come si calcola il netto da ogni minimo. Le pagine dedicate a ciascun livello, con il calcolo del netto passo passo per quella posizione, sono in preparazione. Non è una tabella stipendi, perché una tabella da sola inganna: il minimo contrattuale è un lordo mensile, e tra quel lordo e il netto c'è un percorso intero di contributi, imposte e detrazioni.
+Questa è una pagina guida: spiega il sistema dei livelli e come si calcola il netto da ogni minimo. Non è una tabella stipendi, perché una tabella da sola inganna: il minimo contrattuale è un lordo mensile, e tra quel lordo e il netto c'è un percorso intero di contributi, imposte e detrazioni.
 
 ## Quale metalmeccanico? Prima di tutto, il contratto giusto
 
@@ -35,7 +30,7 @@ Cosa fa salire di livello non è soltanto "fare bene il proprio lavoro" né solt
 
 Il livello più diffuso in produzione è il C3, ed è quello che il contratto usa come riferimento per calcolare gli aumenti. Se in busta paga trovi ancora un numero vecchio ("5° livello"), la corrispondenza sopra ti dice dove sei finito nella scala nuova — ma verifica che la conversione sia stata fatta correttamente: è proprio nel passaggio ai nuovi livelli che alcune aziende hanno lasciato inquadramenti imprecisi.
 
-- Dettaglio per livello: le pagine dedicate a ciascun livello sono in preparazione; i minimi per livello sono nella tabella sotto.
+- Dettaglio per livello: i minimi per livello sono nella tabella sotto.
 
 ## Il minimo tabellare: la base da cui parte tutto
 
@@ -176,7 +171,7 @@ No. Gli straordinari pagano tempo in più, non un ruolo superiore. Un netto alto
 La spiegazione della scala e del calcolo del netto sì — le regole fiscali sono le stesse. Le tabelle dei minimi no: il contratto PMI ha minimi propri, diversi da quelli industria. Verifica sempre il CCNL scritto in busta paga prima di confrontare cifre.
 
 ### Dove trovo il calcolo per il mio livello esatto?
-Nelle pagine di livello, quando saranno pronte, ciascuna riprenderà il calcolo dal lordo al netto per quella posizione. Per ora, per il calcolo con il minimo del tuo livello usa il [calcolatore dello stipendio netto](/). Per le regole fiscali generali, la [guida completa](/come-si-calcola-stipendio-netto/) e la pagina degli [scaglioni IRPEF 2026](/scaglioni-irpef/) restano il riferimento; per il confronto con un altro grande contratto, la pagina sul [CCNL Commercio](/ccnl-commercio/).
+Per il calcolo con il minimo del tuo livello usa il [calcolatore dello stipendio netto](/). Per le regole fiscali generali, la [guida completa](/come-si-calcola-stipendio-netto/) e la pagina degli [scaglioni IRPEF 2026](/scaglioni-irpef/) restano il riferimento; per il confronto con un altro grande contratto, la pagina sul [CCNL Commercio](/ccnl-commercio/).
 
 ## Fonti e aggiornamento
 

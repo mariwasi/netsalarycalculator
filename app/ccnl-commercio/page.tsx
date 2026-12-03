@@ -35,7 +35,7 @@ export default function CcnlCommercioPage() {
             { value: "14", label: "Mensilità: tredicesima e quattordicesima", tone: "lime" },
             { value: "31 marzo 2027", label: "Validità del rinnovo del 22 marzo 2024", tone: "dark" },
           ]}
-          callout="Per questo questa pagina non pubblica una tabella di minimi: i minimi verificati, con data e contratto di riferimento, apparterranno alle pagine di livello, dove ogni cifra potrà essere controllata una per una."
+          callout="Per questo questa pagina non pubblica una tabella di minimi: i minimi per livello vanno verificati sul testo del CCNL."
         />
       </main>
       <Footer />

@@ -1,8 +1,3 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /stipendio-netto-ral-30000/
-> Title tag: RAL 30000 Stipendio Netto: Quanto è il Netto al Mese (2026)
-> Meta description: RAL 30.000 €: lo stipendio netto è 1.903,85 € al mese (24.750,10 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità, esempio completo.
-
 # RAL 30000 stipendio netto: quanto è il netto al mese?
 
 **Ral 30000 stipendio netto: 1.903,85 € al mese** (24.750,10 € l'anno) in Lombardia, con 13 mensilità. Detto in un'altra forma: **30000 euro lordi quanto sono netti?** 1.903,85 € al mese, con le ipotesi dichiarate qui sotto. Se la tua regione o le tue mensilità sono diverse, il numero cambia di poco: la tabella per regione e quella per mensilità, più sotto, danno il valore esatto per il tuo caso, e per qualsiasi altra RAL puoi usare il [calcolatore dello stipendio netto](/) con la tua regione e le tue mensilità.
@@ -99,6 +94,10 @@ Con una RAL di 30.000 €, in Lombardia, 13 mensilità e nessun familiare a cari
 ### Con 14 mensilità quanto è il netto di 30.000 € di RAL?
 
 **1.767,86 € al mese**, con un netto annuo di 24.750,10 €. È il caso del CCNL Commercio, che prevede 14 mensilità; il CCNL Metalmeccanico, con 13 mensilità, dà 1.903,85 € al mese. Stessa RAL, stesso netto annuo, rate diverse.
+
+### 30.000 euro lordi quanto sono netti con 14 mensilità?
+
+Con 14 mensilità sono **1.767,86 € al mese** (24.750,10 € l'anno): è lo stesso valore del ral 30000 stipendio netto con 14 mensilità.
 
 ### La RAL di 30.000 € cambia con la regione?
 

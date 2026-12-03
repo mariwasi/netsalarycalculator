@@ -1,8 +1,3 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /ccnl-commercio/
-> Title tag: CCNL Commercio 2026: Livelli, Stipendio e 14 Mensilità
-> Meta description: Scopri i livelli del CCNL Commercio, il codice CNEL H011, le 14 mensilità, i minimi retributivi e come stimare lo stipendio netto.
-
 # CCNL Commercio: come funzionano i livelli e quanto cambia lo stipendio netto
 
 Il CCNL Commercio — Terziario, Distribuzione e Servizi, codice CNEL H011 — prevede 14 mensilità e 7 livelli. Il livello decide il minimo retributivo e gran parte delle voci in busta paga, e da esso dipende anche lo stipendio netto. Questa pagina spiega come è costruito il sistema dei livelli e come il livello si traduce in netto. Per esempio, un aumento lordo di 5.000 € diventa circa 3.820 € netti.
@@ -11,7 +6,7 @@ Il CCNL Commercio — Terziario, Distribuzione e Servizi, codice CNEL H011 — p
 
 ## Il CCNL Commercio in una frase
 
-Se lavori in un negozio, in un supermercato, in un'azienda di distribuzione o di servizi, è molto probabile che il tuo contratto sia il CCNL del Terziario, della Distribuzione e dei Servizi — quello che tutti chiamano "CCNL Commercio". È il contratto che decide il tuo livello, il tuo minimo retributivo, le tue mensilità e gran parte delle voci che trovi in busta paga. Questa pagina spiega come è costruito il suo sistema di livelli, perché il livello conta più di quanto sembri, e come il livello si traduce in stipendio netto. Per i calcoli livello per livello, invece, le pagine dedicate sono in preparazione: per ora trovi il sistema dei livelli e le regole in questa pagina.
+Se lavori in un negozio, in un supermercato, in un'azienda di distribuzione o di servizi, è molto probabile che il tuo contratto sia il CCNL del Terziario, della Distribuzione e dei Servizi — quello che tutti chiamano "CCNL Commercio". È il contratto che decide il tuo livello, il tuo minimo retributivo, le tue mensilità e gran parte delle voci che trovi in busta paga. Questa pagina spiega come è costruito il suo sistema di livelli, perché il livello conta più di quanto sembri, e come il livello si traduce in stipendio netto. Per i calcoli livello per livello, per ora trovi il sistema dei livelli e le regole in questa pagina.
 
 ## Prima di tutto: quale "Commercio"?
 
@@ -88,7 +83,7 @@ Se qualcosa non torna, la segnalazione va fatta per iscritto all'ufficio del per
 
 ## Attenzione alle tabelle che trovi online
 
-Un'avvertenza onesta, che riguarda anche noi. Se cerchi "stipendio netto livello commercio" trovi tabelle che per lo stesso livello danno cifre diverse anche di centinaia di euro al mese. Non è (solo) incompetenza: spesso le pagine non dicono **a quale contratto** si riferiscono, mescolano il contratto Confcommercio con altri contratti del terziario, o riportano tabelle di anni precedenti come se fossero attuali — e il rinnovo 2024 prevede aumenti a tranches, con le ultime due a novembre 2026 e febbraio 2027, quindi una tabella senza data è inaffidabile per definizione. Gli aumenti 2026: le ultime due tranches del rinnovo 2024 cadono a novembre 2026 e febbraio 2027. Per questo questa pagina non pubblica una tabella di minimi: i minimi verificati, con data e contratto di riferimento, apparterranno alle pagine di livello, dove ogni cifra potrà essere controllata una per una. Nel frattempo, la fonte più affidabile per il tuo stipendio resta la tua busta paga — e il tuo contratto, codice CNEL alla mano.
+Un'avvertenza onesta, che riguarda anche noi. Se cerchi "stipendio netto livello commercio" trovi tabelle che per lo stesso livello danno cifre diverse anche di centinaia di euro al mese. Non è (solo) incompetenza: spesso le pagine non dicono **a quale contratto** si riferiscono, mescolano il contratto Confcommercio con altri contratti del terziario, o riportano tabelle di anni precedenti come se fossero attuali — e il rinnovo 2024 prevede aumenti a tranches, con le ultime due a novembre 2026 e febbraio 2027, quindi una tabella senza data è inaffidabile per definizione. Gli aumenti 2026: le ultime due tranches del rinnovo 2024 cadono a novembre 2026 e febbraio 2027. Per questo questa pagina non pubblica una tabella di minimi: i minimi per livello vanno verificati sul testo del CCNL. Nel frattempo, la fonte più affidabile per il tuo stipendio resta la tua busta paga — e il tuo contratto, codice CNEL alla mano.
 
 ## In sintesi
 
@@ -109,7 +104,7 @@ Sì, perché sale il minimo retributivo — ma l'aumento netto è inferiore a qu
 Nella testata della busta paga, insieme al codice alfanumerico unico del CCNL (archivio CNEL). Per il contratto Confcommercio il codice è H011. La [guida per leggere la busta paga](/come-leggere-la-busta-paga/) mostra dove guardare, voce per voce.
 
 ### Il mio contratto è diverso da quello Confcommercio: questa pagina vale lo stesso?
-Il meccanismo — livelli, mensilità, scatti, superminimo — è simile, ma minimi, maggiorazioni e welfare cambiano da contratto a contratto. Verifica sempre il codice CNEL sulla tua busta prima di applicare qualsiasi cifra letta online, incluse le nostre pagine di livello.
+Il meccanismo — livelli, mensilità, scatti, superminimo — è simile, ma minimi, maggiorazioni e welfare cambiano da contratto a contratto. Verifica sempre il codice CNEL sulla tua busta prima di applicare qualsiasi cifra letta online, incluse le cifre di questa pagina.
 
 ### Il netto cambia da un livello all'altro anche a parità di RAL?
 No: a parità di RAL, regione, mensilità e situazione familiare, il calcolo fiscale è identico a ogni livello. Il livello conta perché determina la RAL di partenza — minimo, scatti, superminimo e indennità — e quindi il reddito su cui si applicano le stesse regole per tutti.

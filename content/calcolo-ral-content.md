@@ -1,8 +1,3 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /calcolo-ral/
-> Title tag: Calcolo RAL 2026: Cos'è la RAL e Come si Converte in Netto
-> Meta description: Calcolo RAL 2026: cos'è la retribuzione annua lorda, cosa include e come si converte in netto. Esempio: RAL 30.000 € → 1.903,85 € al mese.
-
 # Calcolo RAL: cos'è la Retribuzione Annua Lorda e come si converte in netto (2026)
 
 La RAL è la **retribuzione annua lorda**: lo stipendio lordo di un anno intero, prima di contributi e imposte. Si calcola così: **RAL = retribuzione lorda mensile × numero di mensilità**. Con una RAL di 30.000 €, in Lombardia e con 13 mensilità, lo stipendio netto è **24.750,10 € l'anno, cioè 1.903,85 € al mese**. Questa guida spiega il calcolo della RAL passo passo — cos'è la RAL, cosa include e come si arriva al netto mensile — e per il tuo caso usa il [calcolatore dello stipendio netto](/) con la tua RAL, la tua regione e le tue mensilità: il risultato arriva in un minuto, con il dettaglio voce per voce.
@@ -195,6 +190,6 @@ No. Il costo per il datore di lavoro è circa il **35–40% sopra la RAL**: aggi
 
 ### Come si calcola la RAL dalla paga oraria?
 
-**RAL = paga oraria × ore settimanali × 52 settimane.** Esempio: 10 € l'ora × 40 ore a settimana × 52 settimane = **20.800 €** di RAL. È il lordo annuo prima di contributi e imposte; il netto si calcola poi con i cinque passaggi. La pagina dedicata al calcolo dalla paga oraria è in preparazione.
+**RAL = paga oraria × ore settimanali × 52 settimane.** Esempio: 10 € l'ora × 40 ore a settimana × 52 settimane = **20.800 €** di RAL. È il lordo annuo prima di contributi e imposte; il netto si calcola poi con i cinque passaggi.
 
 *Ultimo aggiornamento: novembre 2026. Le informazioni hanno carattere divulgativo e non sostituiscono la consulenza di un commercialista o di un consulente del lavoro. Fonti normative: TUIR (D.P.R. 917/1986), artt. 11, 12, 13 e 51; Legge di Bilancio 2026 (L. 199/2025) per il secondo scaglione al 33%; L. 207/2024 per la disciplina strutturale del cuneo fiscale; D.Lgs. 81/2015, art. 7 per il part-time.*

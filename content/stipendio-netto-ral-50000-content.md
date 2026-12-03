@@ -1,8 +1,3 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /stipendio-netto-ral-50000/
-> Title tag: RAL 50000 Stipendio Netto: Quanto è il Netto al Mese (2026)
-> Meta description: RAL 50.000 €: lo stipendio netto è 2.548,14 € al mese (33.125,85 € l'anno) in Lombardia, 13 mensilità. Tabella per regione e mensilità, esempio completo.
-
 # RAL 50000 stipendio netto: quanto è il netto al mese?
 
 **Ral 50000 stipendio netto: 2.548,14 € al mese** (33.125,85 € l'anno) in Lombardia, con 13 mensilità. Detto in un'altra forma: **50000 euro lordi quanto sono netti?** 2.548,14 € al mese, con le ipotesi dichiarate qui sotto. Se la tua regione o le tue mensilità sono diverse, il numero cambia di poco: la tabella per regione e quella per mensilità, più sotto, danno il valore esatto per il tuo caso, e per qualsiasi altra RAL puoi usare il [calcolatore dello stipendio netto](/) con la tua regione e le tue mensilità.
@@ -38,7 +33,7 @@ Il caso più comune, svolto per intero. Tempo indeterminato, nessun familiare a 
 | **Stipendio netto annuo** | — | **33.125,85 €** |
 | **Stipendio netto mensile (13 mensilità)** | 33.125,85 / 13 | **2.548,14 €** |
 
-Due controlli che vale la pena fare su questa tabella. Primo: il netto è il **66,3%** del lordo — resta solo la detrazione per lavoro dipendente, al minimo di 690 €, contro un'IRPEF lorda di 12.183,65 €. Secondo: la detrazione per lavoro dipendente è al **minimo di 690 €**: il meccanismo a scalare l'ha ridotta fino al pavimento previsto dall'art. 13 TUIR. Non restano bonus, cuneo fiscale né maggiorazione: il netto è il 66,3% del lordo. Il dettaglio di ogni passaggio è nella pagina sul [calcolo dell'IRPEF](/calcolo-irpef/) e nella [guida al calcolo dello stipendio netto](/come-si-calcola-stipendio-netto/).
+Due controlli che vale la pena fare su questa tabella. Primo: il netto è il **66,3%** del lordo — resta solo la detrazione per lavoro dipendente, al minimo di 690 €, contro un'IRPEF lorda di 12.183,65 €. Secondo: la detrazione per lavoro dipendente è al **minimo di 690 €**: il meccanismo a scalare l'ha ridotta fino al pavimento previsto dall'art. 13 TUIR. Non restano bonus, cuneo fiscale né maggiorazione: il netto è il 66,3% del lordo. Il calcolo IRPEF su 50.000 euro parte dall'imponibile di 45.405,00 €, dopo i contributi INPS: il 23% copre i primi 28.000 € e il 33% i restanti 17.405,00 €, per un'IRPEF lorda di 12.183,65 €. Il dettaglio di ogni passaggio è nella pagina sul [calcolo dell'IRPEF](/calcolo-irpef/) e nella [guida al calcolo dello stipendio netto](/come-si-calcola-stipendio-netto/).
 
 ## Tabella: netto mensile per regione (RAL 50.000 €, 13 mensilità)
 
@@ -97,6 +92,10 @@ Con una RAL di 50.000 €, in Lombardia, 13 mensilità e nessun familiare a cari
 ### Con 14 mensilità quanto è il netto di 50.000 € di RAL?
 
 **2.366,13 € al mese**, con un netto annuo di 33.125,85 €. È il caso del CCNL Commercio, che prevede 14 mensilità; il CCNL Metalmeccanico, con 13 mensilità, dà 2.548,14 € al mese. Stessa RAL, stesso netto annuo, rate diverse.
+
+### Quanto è il ral 50000 stipendio netto con 14 mensilità?
+
+Con 14 mensilità è **2.366,13 € al mese** (33.125,85 € l'anno).
 
 ### La RAL di 50.000 € cambia con la regione?
 

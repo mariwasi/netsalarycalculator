@@ -1,8 +1,3 @@
-> INSTRUCTIONS FOR CURSOR (not page content):
-> Page: /preavviso-dimissioni/
-> Title tag: Preavviso Dimissioni 2026: Giorni, Calcolo e Regole
-> Meta description: Scopri quanti giorni di preavviso devi dare per dimetterti, come calcolare la data di uscita, cosa succede se non lo rispetti e come fare le dimissioni online.
-
 # Preavviso dimissioni: come funziona, da quando decorre e quanto ti costa saltarlo
 
 Hai deciso di lasciare il lavoro e la prima domanda che ti fanno al colloquio nuovo è sempre la stessa: “da quando saresti disponibile?”. La risposta dipende dal **preavviso dimissioni**: il periodo che deve passare tra la comunicazione delle dimissioni e l'ultimo giorno di lavoro. La durata la decide il tuo CCNL in base a livello e anzianità, e i giorni si contano in giorni di calendario (art. 2118 c.c.). Non è un numero unico uguale per tutti, e sbagliare il conto può costarti una trattenuta nell'ultima busta paga — in questa pagina trovi come funziona, da che cosa dipende la sua durata, come si contano i giorni, che cosa succede se non lo rispetti e che cosa ti spetta alla fine del rapporto, con esempi in euro calcolati sul caso che usiamo in tutto il sito.
