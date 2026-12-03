@@ -70,6 +70,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/stipendio-netto-ral-35000`,
+      lastModified: new Date("2026-12-03"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/stipendio-netto-ral-40000`,
+      lastModified: new Date("2026-12-03"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/stipendio-netto-ral-45000`,
+      lastModified: new Date("2026-12-03"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/stipendio-netto-ral-50000`,
+      lastModified: new Date("2026-12-03"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URL}/ccnl-metalmeccanico`,
       lastModified: new Date("2026-12-01"),
       changeFrequency: "monthly",

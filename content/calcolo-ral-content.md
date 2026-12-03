@@ -92,13 +92,15 @@ Due controlli che vale la pena fare su questa tabella. Primo: il netto è l'**82
 | RAL annua | Netto mensile (13 mensilità) |
 |---|---|
 | 20.000 € | 1.374,07 € |
-| 25.000 € | 1.667,93 € |
+| [25.000 €](/stipendio-netto-ral-25000/) | 1.667,93 € |
 | [28.000 €](/stipendio-netto-ral-28000/) | 1.811,49 € |
 | [30.000 €](/stipendio-netto-ral-30000/) | 1.903,85 € |
-| 40.000 € | 2.165,81 € |
-| 50.000 € | 2.548,14 € |
+| [35.000 €](/stipendio-netto-ral-35000/) | 2.014,74 € |
+| [40.000 €](/stipendio-netto-ral-40000/) | 2.165,81 € |
+| [45.000 €](/stipendio-netto-ral-45000/) | 2.328,11 € |
+| [50.000 €](/stipendio-netto-ral-50000/) | 2.548,14 € |
 
-Tutti i valori sono per un dipendente privato, tempo indeterminato, senza familiari a carico, con le regole 2026. Il netto annuo del caso da 30.000 € è 24.750,10 € (vedi l'esempio completo sopra). Per altri importi — ad esempio 45.000 € — le pagine dedicate sono in preparazione: il metodo è sempre quello dei cinque passaggi, e il [calcolatore dello stipendio netto](/) calcola già qualsiasi RAL.
+Tutti i valori sono per un dipendente privato, tempo indeterminato, senza familiari a carico, con le regole 2026. Il netto annuo del caso da 30.000 € è 24.750,10 € (vedi l'esempio completo sopra). Per altri importi il metodo è sempre quello dei cinque passaggi, e il [calcolatore dello stipendio netto](/) calcola già qualsiasi RAL.
 
 ## 12, 13 o 14 mensilità: cosa cambia (e cosa no)
 

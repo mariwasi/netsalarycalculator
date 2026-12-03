@@ -82,7 +82,7 @@ RAL 30.000 € = 24.750,10 € netti l'anno; il mensile dipende solo dalle mensi
 
 ## Importi vicini e guida alla RAL
 
-Se la tua RAL non è 30.000 €, i valori vicini sono: [RAL 25.000 € → 1.667,93 € al mese](/stipendio-netto-ral-25000/); [RAL 28.000 € → 1.811,49 € al mese](/stipendio-netto-ral-28000/); RAL 35.000 € → 2.014,74 € al mese (pagina in preparazione) (Lombardia, 13 mensilità, nessun familiare a carico). Per capire cos'è la RAL, cosa include e come si converte in netto in cinque passaggi, leggi la guida [calcolo RAL](/calcolo-ral/); per applicare il calcolo alla tua RAL, alla tua regione e alle tue mensilità, usa il [calcolatore dello stipendio netto](/) e confronta il dettaglio voce per voce con l'esempio di questa pagina.
+Se la tua RAL non è 30.000 €, i valori vicini sono: [RAL 25.000 € → 1.667,93 € al mese](/stipendio-netto-ral-25000/); [RAL 28.000 € → 1.811,49 € al mese](/stipendio-netto-ral-28000/); [RAL 35.000 € → 2.014,74 € al mese](/stipendio-netto-ral-35000/) (Lombardia, 13 mensilità, nessun familiare a carico). Per capire cos'è la RAL, cosa include e come si converte in netto in cinque passaggi, leggi la guida [calcolo RAL](/calcolo-ral/); per applicare il calcolo alla tua RAL, alla tua regione e alle tue mensilità, usa il [calcolatore dello stipendio netto](/) e confronta il dettaglio voce per voce con l'esempio di questa pagina.
 
 ## Domande frequenti su RAL 30.000 €
 
